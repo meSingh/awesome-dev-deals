@@ -56,12 +56,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
-  - [AI tools](#ai-tools) (2)
+  - [AI tools](#ai-tools) (3)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (1)
-  - [Developer tools](#developer-tools-1) (3)
-  - [Hosting and cloud](#hosting-and-cloud-1) (3)
-  - [Email](#email) (2)
-  - [SEO and marketing](#seo-and-marketing) (2)
+  - [Developer tools](#developer-tools-1) (5)
+  - [Hosting and cloud](#hosting-and-cloud-1) (4)
+  - [Email](#email) (3)
+  - [SEO and marketing](#seo-and-marketing) (4)
   - [Courses and books](#courses-and-books) (3)
   - [Productivity](#productivity) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps) (4)
@@ -99,6 +99,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [Orwellix](https://orwellix.com/lifetime-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI writing editor with an agent that edits your document in place, plus grammar, readability and plagiarism checks | **Lifetime for $249 once; Premium is $468 a year** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://orwellix.com/lifetime-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Taskade](https://www.taskade.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace | **30% off first invoice on yearly (CYBER)** with code `CYBER` | 3&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.taskade.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Whizi](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android | **30% off the first year of yearly plans** | 24&nbsp;Nov&nbsp;to&nbsp;24&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
@@ -114,6 +115,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Abstract API](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Utility APIs for email validation, IP geolocation, phone validation and company enrichment | **20% off any plan, monthly or annual** with code `BLACK20` | 17&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | **60% off all plans** with code `BLACKFRIDAY2026` | 2&nbsp;Nov&nbsp;to&nbsp;30&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [JetBrains for Startups](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | IntelliJ IDEA, PyCharm, WebStorm and the rest of the IDEs and team tools, for startups founded in the last five years | **50% off all JetBrains tools for up to five years** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [PostHog for Startups](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Product analytics, session replay, error tracking and a data warehouse in one platform, with partner perks for early teams | **$50,000 in credits for 12 months** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://posthog.com/startups?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [ProWebLook](https://proweblook.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Verification & data APIs (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server | **30% off never-expiring API credit packs & plans** with code `BFCM2026` | 29&nbsp;Nov&nbsp;to&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://proweblook.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Hosting and cloud
@@ -121,6 +124,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Web hosting, managed WordPress hosting, reseller hosting and cloud VPS | **Up to 88% off hosting, from $1.49/mo on 36-month plans** | 27&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Cloudflare for Startups](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding | **$10k in credits, up to $350k for funded startups** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | KVM virtual private servers with root access | **Up to 70% off VPS hosting** | 19&nbsp;Oct&nbsp;to&nbsp;14&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | VPS and dedicated server hosting with data centers in New York City and Seattle | **16 GB VPS for $75 a year instead of $120** | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
@@ -129,6 +133,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [MailerLite](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing platform with automation, landing pages and an API | **26% off an annual plan** with code `LITEFRIDAY26` | 17&nbsp;Nov&nbsp;to&nbsp;18&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [MailSketch](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email builder with 1,200+ templates, a brand kit and pre-send checks; exports HTML for Mailchimp, Klaviyo, Brevo and others | **Lifetime plans from $99 one-time** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Transactional email API for developers with a free tier and EU hosting | **40% off the first 12 monthly payments** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### SEO and marketing
@@ -136,7 +141,9 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [GrackerAI](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Tracks how a B2B software brand shows up in answers from AI search engines | **20% off** with code `BF2026` | 27&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://gracker.ai/blog/black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Minilytics](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Open source web analytics that ties revenue from Stripe, Polar, Dodo and Razorpay to the post or source that brought each customer | **Lifetime for $49 once, then $100** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pirsch Analytics](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Cookie-free web analytics service with an API, hosted in the EU | **20% off the first monthly or annual payment** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Powers4GA](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Google Analytics dashboard that shows which sources bring in sales, with Stripe and Dodo Payments revenue and unlimited sites | **Lifetime for $39 once at launch price, then $49** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Courses and books
 

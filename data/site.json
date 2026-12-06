@@ -149,6 +149,20 @@
    "image": "https://clipbook.app/images/og-image.png"
   },
   {
+   "id": "cloudflare-startups",
+   "name": "Cloudflare for Startups",
+   "url": "https://www.cloudflare.com/startups/",
+   "section": "general",
+   "category": "hosting",
+   "discount": "$10k in credits, up to $350k for funded startups",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding",
+   "added": "2026-12-07",
+   "image": "https://www.cloudflare.com/preview.png"
+  },
+  {
    "id": "craft",
    "name": "Craft",
    "url": "https://www.craft.do/pricing",
@@ -279,6 +293,21 @@
    "added": "2026-12-07"
   },
   {
+   "id": "jetbrains-startups",
+   "name": "JetBrains for Startups",
+   "url": "https://www.jetbrains.com/startups/",
+   "section": "general",
+   "category": "dev",
+   "discount": "50% off all JetBrains tools for up to five years",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "IntelliJ IDEA, PyCharm, WebStorm and the rest of the IDEs and team tools, for startups founded in the last five years",
+   "added": "2026-12-07",
+   "image": "https://resources.jetbrains.com/storage/products/startups/img/meta/preview.png",
+   "logo": "https://www.jetbrains.com/apple-touch-icon.png"
+  },
+  {
    "id": "labex-pro",
    "name": "LabEx Pro",
    "url": "https://labex.io/pricing",
@@ -305,6 +334,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "mailsketch",
+   "name": "MailSketch",
+   "url": "https://mailsketch.com/pricing",
+   "section": "general",
+   "category": "email",
+   "discount": "Lifetime plans from $99 one-time",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Email builder with 1,200+ templates, a brand kit and pre-send checks; exports HTML for Mailchimp, Klaviyo, Brevo and others",
+   "added": "2026-12-07",
+   "image": "https://mailsketch.com/landing/v82/og-image-v2.png",
+   "logo": "https://mailsketch.com/apple-touch-icon.png"
+  },
+  {
    "id": "mastering-laravel-testing",
    "name": "Mastering Laravel Testing",
    "url": "https://masteringlaravel.io/courses/testing",
@@ -316,6 +360,21 @@
    "ends": "2026-12-07",
    "description": "Course on testing Laravel applications",
    "added": "2026-11-26"
+  },
+  {
+   "id": "minilytics",
+   "name": "Minilytics",
+   "url": "https://minilytics.app/",
+   "section": "general",
+   "category": "marketing",
+   "discount": "Lifetime for $49 once, then $100",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Open source web analytics that ties revenue from Stripe, Polar, Dodo and Razorpay to the post or source that brought each customer",
+   "added": "2026-12-07",
+   "image": "https://minilytics.app/og-image.png",
+   "logo": "https://minilytics.app/apple-touch-icon.png"
   },
   {
    "id": "molyin",
@@ -344,6 +403,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "orwellix",
+   "name": "Orwellix",
+   "url": "https://orwellix.com/lifetime-deal",
+   "section": "general",
+   "category": "ai",
+   "discount": "Lifetime for $249 once; Premium is $468 a year",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "AI writing editor with an agent that edits your document in place, plus grammar, readability and plagiarism checks",
+   "added": "2026-12-07",
+   "image": "https://orwellix.com/og/og-home.png",
+   "logo": "https://orwellix.com/apple-touch-icon.png"
+  },
+  {
    "id": "pirsch-analytics",
    "name": "Pirsch Analytics",
    "url": "https://pirsch.io/pricing",
@@ -355,6 +429,35 @@
    "ends": "2026-12-31",
    "description": "Cookie-free web analytics service with an API, hosted in the EU",
    "added": "2026-11-26"
+  },
+  {
+   "id": "posthog-startups",
+   "name": "PostHog for Startups",
+   "url": "https://posthog.com/startups",
+   "section": "general",
+   "category": "dev",
+   "discount": "$50,000 in credits for 12 months",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Product analytics, session replay, error tracking and a data warehouse in one platform, with partner perks for early teams",
+   "added": "2026-12-07",
+   "image": "https://posthog.com/images/og/default.png"
+  },
+  {
+   "id": "powers4ga",
+   "name": "Powers4GA",
+   "url": "https://powers4ga.com/",
+   "section": "general",
+   "category": "marketing",
+   "discount": "Lifetime for $39 once at launch price, then $49",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Google Analytics dashboard that shows which sources bring in sales, with Stripe and Dodo Payments revenue and unlimited sites",
+   "added": "2026-12-07",
+   "image": "https://powers4ga.com/og/home.webp",
+   "logo": "https://powers4ga.com/apple-touch-icon.png"
   },
   {
    "id": "proweblook",

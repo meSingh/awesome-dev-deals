@@ -1,0 +1,14 @@
+name: Cloudflare for Startups
+url: https://www.cloudflare.com/startups/
+section: general
+category: Hosting and cloud
+discount: $10k in credits, up to $350k for funded startups
+code:
+starts: 2026-12-07
+ends:
+description: Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding
+image: https://www.cloudflare.com/preview.png
+logo:
+relation: No relation
+added: 2026-12-07
+submitter: meSingh
