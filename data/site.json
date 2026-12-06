@@ -384,21 +384,6 @@
    "logo": "https://cdn.fliki.ai/public/favicon/apple-touch-icon.png?v=0.1"
   },
   {
-   "id": "flowbite",
-   "name": "Flowbite Pro",
-   "url": "https://flowbite.com/black-friday/",
-   "section": "general",
-   "category": "design",
-   "discount": "A free year of TypeUI Creative with Flowbite Pro",
-   "code": "",
-   "starts": "2026-11-29",
-   "ends": "",
-   "description": "Tailwind CSS UI blocks, an admin dashboard and a Figma design system, sold as a one-time licence",
-   "added": "2026-11-29",
-   "image": "https://flowbite.com/images/og-image.png",
-   "logo": "https://flowbite.com/apple-touch-icon.png"
-  },
-  {
    "id": "frontkit",
    "name": "Frontkit",
    "url": "https://thefrontkit.com/templates",
@@ -945,19 +930,6 @@
    "logo": "https://purevoltage.com/wp-content/uploads/2025/02/cropped-ico-180x180.png"
   },
   {
-   "id": "racknerd",
-   "name": "RackNerd",
-   "url": "https://www.racknerd.com/BlackFriday/",
-   "section": "general",
-   "category": "hosting",
-   "discount": "KVM VPS from $15.98 a year, renews at the same price",
-   "code": "",
-   "starts": "2026-11-29",
-   "ends": "",
-   "description": "Budget hosting company offering KVM VPS, shared, reseller hosting and dedicated servers across several data centre locations",
-   "added": "2026-11-29"
-  },
-  {
    "id": "saasykit",
    "name": "SaaSykit",
    "url": "https://saasykit.com/",
@@ -1025,19 +997,6 @@
    "added": "2026-11-29",
    "image": "https://www.sender.net/assets/compressed-images/sender-cover.png",
    "logo": "https://www.sender.net/assets/touchicon-180.png?v=1"
-  },
-  {
-   "id": "sequenzy",
-   "name": "Sequenzy",
-   "url": "https://www.sequenzy.com/black-friday",
-   "section": "general",
-   "category": "email",
-   "discount": "30% off any annual plan",
-   "code": "BLACKFRIDAY",
-   "starts": "",
-   "ends": "",
-   "description": "Email tool for campaigns, sequences and transactional email, with API, CLI and MCP access",
-   "added": "2026-11-26"
   },
   {
    "id": "shadcnblocks",

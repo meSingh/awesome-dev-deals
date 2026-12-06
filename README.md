@@ -59,9 +59,9 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI tools](#ai-tools) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
   - [Developer tools](#developer-tools-1) (9)
-  - [Hosting and cloud](#hosting-and-cloud-1) (6)
-  - [Email](#email) (7)
-  - [Design and UI](#design-and-ui) (6)
+  - [Hosting and cloud](#hosting-and-cloud-1) (5)
+  - [Email](#email) (6)
+  - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing) (4)
   - [Courses and books](#courses-and-books) (9)
@@ -144,7 +144,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [DeployHQ](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Deployment service that builds and ships code from Git repositories to your servers | **50% off for 3 months** |  | [Get&nbsp;the&nbsp;deal](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | KVM virtual private servers with root access | **Up to 70% off VPS hosting** | 19&nbsp;Oct&nbsp;to&nbsp;14&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | VPS and dedicated server hosting with data centers in New York City and Seattle | **16 GB VPS for $75 a year instead of $120** | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [RackNerd](https://www.racknerd.com/BlackFriday/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Budget hosting company offering KVM VPS, shared, reseller hosting and dedicated servers across several data centre locations | **KVM VPS from $15.98 a year, renews at the same price** |  | [Get&nbsp;the&nbsp;deal](https://www.racknerd.com/BlackFriday/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Email
 
@@ -156,13 +155,11 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [MailSketch](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email builder with 1,200+ templates, a brand kit and pre-send checks; exports HTML for Mailchimp, Klaviyo, Brevo and others | **Lifetime plans from $99 one-time** |  | [Get&nbsp;the&nbsp;deal](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Transactional email API for developers with a free tier and EU hosting | **40% off the first 12 monthly payments** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Sender](https://www.sender.net/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An email and SMS marketing service with a drag and drop editor, automations, signup forms and a free plan for small lists | **Up to 60% off 24-month plans, 30% off annual** |  | [Get&nbsp;the&nbsp;deal](https://www.sender.net/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Sequenzy](https://www.sequenzy.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email tool for campaigns, sequences and transactional email, with API, CLI and MCP access | **30% off any annual plan** with code `BLACKFRIDAY` |  | [Get&nbsp;the&nbsp;deal](https://www.sequenzy.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Design and UI
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [Flowbite Pro](https://flowbite.com/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Tailwind CSS UI blocks, an admin dashboard and a Figma design system, sold as a one-time licence | **A free year of TypeUI Creative with Flowbite Pro** |  | [Get&nbsp;the&nbsp;deal](https://flowbite.com/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [LottieFiles](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Platform for creating, editing and shipping Lottie animations for web and apps | **50% off the Individual plan, billed annually** |  | [Get&nbsp;the&nbsp;deal](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MingCute](https://www.mingcute.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An open source icon library with a Pro set, a Figma UI kit and packages for React, Vue, Svelte and plain SVG | **30% off all MingCute products** with code `BF2026` |  | [Get&nbsp;the&nbsp;deal](https://www.mingcute.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Shadcnblocks](https://www.shadcnblocks.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Library of shadcn/ui blocks, components, templates and an admin kit | **40% off everything** |  | [Get&nbsp;the&nbsp;deal](https://www.shadcnblocks.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
