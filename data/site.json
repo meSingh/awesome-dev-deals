@@ -33,6 +33,354 @@
  ],
  "submit": "https://github.com/meSingh/awesome-dev-deals/issues/new?template=submit-deal.yml",
  "submitPr": "https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A",
- "categories": [],
- "deals": []
+ "categories": [
+  {
+   "id": "ai",
+   "name": "AI tools"
+  },
+  {
+   "id": "media",
+   "name": "AI video, image and voice"
+  },
+  {
+   "id": "dev",
+   "name": "Developer tools"
+  },
+  {
+   "id": "hosting",
+   "name": "Hosting and cloud"
+  },
+  {
+   "id": "email",
+   "name": "Email"
+  },
+  {
+   "id": "marketing",
+   "name": "SEO and marketing"
+  },
+  {
+   "id": "learn",
+   "name": "Courses and books"
+  },
+  {
+   "id": "productivity",
+   "name": "Productivity"
+  },
+  {
+   "id": "desktop",
+   "name": "Mac and desktop apps"
+  },
+  {
+   "id": "security",
+   "name": "Security"
+  }
+ ],
+ "deals": [
+  {
+   "id": "abstract-api",
+   "name": "Abstract API",
+   "url": "https://www.abstractapi.com/guides/other/black-friday-saas-deals",
+   "section": "general",
+   "category": "dev",
+   "discount": "20% off any plan, monthly or annual",
+   "code": "BLACK20",
+   "starts": "2026-11-17",
+   "ends": "2026-12-10",
+   "description": "Utility APIs for email validation, IP geolocation, phone validation and company enrichment",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "chemicloud",
+   "name": "ChemiCloud",
+   "url": "https://chemicloud.com/black-friday-web-hosting-deals",
+   "section": "general",
+   "category": "hosting",
+   "discount": "Up to 88% off hosting, from $1.49/mo on 36-month plans",
+   "code": "",
+   "starts": "2026-11-27",
+   "ends": "2026-12-07",
+   "description": "Web hosting, managed WordPress hosting, reseller hosting and cloud VPS",
+   "added": "2026-11-27",
+   "image": "https://chemicloud.com/templates/lagom2/assets/img/page-manager/%20Black-Friday-2026-Sale.png",
+   "logo": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-180.png"
+  },
+  {
+   "id": "clipbook",
+   "name": "ClipBook",
+   "url": "https://clipbook.app/",
+   "section": "general",
+   "category": "desktop",
+   "discount": "50% off, $7.49 instead of $14.99",
+   "code": "BLACK26",
+   "starts": "2026-11-27",
+   "ends": "2026-12-15",
+   "description": "A keyboard-first, open source clipboard history manager for Mac",
+   "added": "2026-11-27",
+   "image": "https://clipbook.app/images/og-image.png"
+  },
+  {
+   "id": "craft",
+   "name": "Craft",
+   "url": "https://www.craft.do/pricing",
+   "section": "general",
+   "category": "desktop",
+   "discount": "40% off yearly Plus and Family, kept at every renewal",
+   "code": "BLACKFRIDAY26-A",
+   "starts": "2026-11-16",
+   "ends": "2026-12-09",
+   "description": "Native app for notes, docs and tasks on Mac, iPhone and iPad, with whiteboards, publish to web, AI tool connections and BYOK",
+   "added": "2026-11-30",
+   "image": "https://www.craft.do/craft_og.png",
+   "logo": "https://www.craft.do/images/favicon-large.png"
+  },
+  {
+   "id": "desktime",
+   "name": "DeskTime",
+   "url": "https://desktime.com/pricing",
+   "section": "general",
+   "category": "productivity",
+   "discount": "50% off annual plans for teams of 5 or more",
+   "code": "DTBF50",
+   "starts": "2026-11-27",
+   "ends": "2026-12-07",
+   "description": "Time tracking app for teams that records hours, projects and app usage automatically",
+   "added": "2026-11-27",
+   "image": "https://desktime.com/static/og/pricing.png",
+   "logo": "https://desktime.com/favicon/apple-touch-icon.png"
+  },
+  {
+   "id": "devutils",
+   "name": "DevUtils",
+   "url": "https://devutils.com/pricing/",
+   "section": "general",
+   "category": "dev",
+   "discount": "60% off all plans",
+   "code": "BLACKFRIDAY2026",
+   "starts": "2026-11-02",
+   "ends": "2026-12-30",
+   "description": "Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester",
+   "added": "2026-11-27",
+   "image": "https://devutils.com/social-poster.png",
+   "logo": "https://devutils.com/apple.png"
+  },
+  {
+   "id": "exploring-java-libraries",
+   "name": "Exploring Java Libraries",
+   "url": "https://leanpub.com/java-libraries-guide-1",
+   "section": "general",
+   "category": "learn",
+   "discount": "50% off both volumes, $10 each",
+   "code": "BLACKFRIDAY50",
+   "starts": "2026-11-26",
+   "ends": "2026-12-10",
+   "description": "A two volume guide to 450+ Java libraries with practical examples and projects",
+   "added": "2026-11-27",
+   "image": "https://d2sofvawe08yqg.cloudfront.net/java-libraries-guide-1/s_hero2x?1795639435&1795639435",
+   "logo": "https://leanpub.com/apple-touch-icon.png"
+  },
+  {
+   "id": "grackerai",
+   "name": "GrackerAI",
+   "url": "https://gracker.ai/blog/black-friday-deals",
+   "section": "general",
+   "category": "marketing",
+   "discount": "20% off",
+   "code": "BF2026",
+   "starts": "2026-11-27",
+   "ends": "2026-12-15",
+   "description": "Tracks how a B2B software brand shows up in answers from AI search engines",
+   "added": "2026-11-27",
+   "image": "https://gracker.ai/blog/images/black-friday-deals.jpg"
+  },
+  {
+   "id": "hostinger-vps",
+   "name": "Hostinger VPS",
+   "url": "https://www.hostinger.com/black-friday-vps-deals",
+   "section": "general",
+   "category": "hosting",
+   "discount": "Up to 70% off VPS hosting",
+   "code": "",
+   "starts": "2026-10-19",
+   "ends": "2026-12-14",
+   "description": "KVM virtual private servers with root access",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "labex-pro",
+   "name": "LabEx Pro",
+   "url": "https://labex.io/pricing",
+   "section": "general",
+   "category": "learn",
+   "discount": "50% off 2 years, $99.90 one-time",
+   "code": "2026BF50",
+   "starts": "2026-11-15",
+   "ends": "2026-12-07",
+   "description": "Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud",
+   "added": "2026-11-27"
+  },
+  {
+   "id": "mailerlite",
+   "name": "MailerLite",
+   "url": "https://www.mailerlite.com/black-friday-deal",
+   "section": "general",
+   "category": "email",
+   "discount": "26% off an annual plan",
+   "code": "LITEFRIDAY26",
+   "starts": "2026-11-17",
+   "ends": "2026-12-18",
+   "description": "Email marketing platform with automation, landing pages and an API",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "mastering-laravel-testing",
+   "name": "Mastering Laravel Testing",
+   "url": "https://masteringlaravel.io/courses/testing",
+   "section": "general",
+   "category": "learn",
+   "discount": "$149 instead of $249",
+   "code": "",
+   "starts": "",
+   "ends": "2026-12-07",
+   "description": "Course on testing Laravel applications",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "molyin",
+   "name": "Molyin",
+   "url": "https://molyin.com/black-friday",
+   "section": "general",
+   "category": "media",
+   "discount": "Up to 60% off annual plans, 20% off credit packs",
+   "code": "",
+   "starts": "2026-12-01",
+   "ends": "2026-12-08",
+   "description": "AI studio for video, image and music generation, with several models under one credit pool",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "nuntly",
+   "name": "Nuntly",
+   "url": "https://nuntly.com/black-friday",
+   "section": "general",
+   "category": "email",
+   "discount": "40% off the first 12 monthly payments",
+   "code": "BLACKFRIDAY26",
+   "starts": "",
+   "ends": "2026-12-31",
+   "description": "Transactional email API for developers with a free tier and EU hosting",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "pirsch-analytics",
+   "name": "Pirsch Analytics",
+   "url": "https://pirsch.io/pricing",
+   "section": "general",
+   "category": "marketing",
+   "discount": "20% off the first monthly or annual payment",
+   "code": "BLACKFRIDAY26",
+   "starts": "",
+   "ends": "2026-12-31",
+   "description": "Cookie-free web analytics service with an API, hosted in the EU",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "proweblook",
+   "name": "ProWebLook",
+   "url": "https://proweblook.com/pricing",
+   "section": "general",
+   "category": "dev",
+   "discount": "30% off never-expiring API credit packs & plans",
+   "code": "BFCM2026",
+   "starts": "2026-11-29",
+   "ends": "2026-12-16",
+   "description": "Verification & data APIs (WhatsApp, Phone, Email, Caller ID, 62-DNSBL Blacklist, Edge GeoIP, Social Scrapers) + 19-tool Remote MCP Server",
+   "added": "2026-11-29",
+   "image": "https://proweblook.com/upload/7c772ed5ff95dc565c4a884ff0173b2e.png"
+  },
+  {
+   "id": "purevoltage",
+   "name": "PureVoltage",
+   "url": "https://purevoltage.com/black-friday-sale/vps/",
+   "section": "general",
+   "category": "hosting",
+   "discount": "16 GB VPS for $75 a year instead of $120",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-10",
+   "description": "VPS and dedicated server hosting with data centers in New York City and Seattle",
+   "added": "2026-11-27",
+   "logo": "https://purevoltage.com/wp-content/uploads/2025/02/cropped-ico-180x180.png"
+  },
+  {
+   "id": "screensage-pro",
+   "name": "ScreenSage Pro",
+   "url": "https://screensage.pro/bf2026",
+   "section": "general",
+   "category": "desktop",
+   "discount": "46% off the lifetime license, $79.90 instead of $149",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-15",
+   "description": "A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion",
+   "added": "2026-11-27",
+   "image": "https://screensage.pro/images/og.png"
+  },
+  {
+   "id": "ssojet",
+   "name": "SSOJet",
+   "url": "https://ssojet.com/blog/black-friday-deals",
+   "section": "general",
+   "category": "security",
+   "discount": "20% off",
+   "code": "BF2026",
+   "starts": "",
+   "ends": "2026-12-15",
+   "description": "Enterprise SSO, SCIM and directory sync API for B2B SaaS apps",
+   "added": "2026-11-26"
+  },
+  {
+   "id": "tangrid",
+   "name": "Tangrid",
+   "url": "https://tangrid.app/",
+   "section": "general",
+   "category": "desktop",
+   "discount": "25% off",
+   "code": "BLACK5D",
+   "starts": "2026-11-27",
+   "ends": "2026-12-11",
+   "description": "A Mac window manager for tiling, snapping and tab grouping, with a window switcher",
+   "added": "2026-11-27",
+   "image": "https://tangrid.app/home/flow-demo-poster.jpg"
+  },
+  {
+   "id": "taskade",
+   "name": "Taskade",
+   "url": "https://www.taskade.com/pricing",
+   "section": "general",
+   "category": "ai",
+   "discount": "30% off first invoice on yearly (CYBER)",
+   "code": "CYBER",
+   "starts": "2026-12-03",
+   "ends": "2026-12-31",
+   "description": "Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace",
+   "added": "2026-12-04",
+   "image": "https://www.taskade.com/static_images/taskade-genesis-mascot-2026.png",
+   "logo": "https://www.taskade.com/static_images/taskade-mascot-2026-180.png"
+  },
+  {
+   "id": "whizi",
+   "name": "Whizi",
+   "url": "https://whizi.io/pricing/",
+   "section": "general",
+   "category": "ai",
+   "discount": "30% off the first year of yearly plans",
+   "code": "",
+   "starts": "2026-11-24",
+   "ends": "2026-12-24",
+   "description": "One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android",
+   "added": "2026-11-27",
+   "image": "https://whizi.io/og/pricing.png",
+   "logo": "https://whizi.io/icon-512.png"
+  }
+ ]
 }
