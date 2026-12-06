@@ -1,0 +1,49 @@
+# The sections of the list, in the order they appear in the README and on dev.express.
+#
+# current: which section leads the README title, the banner and the page on dev.express.
+#   Set it to a section id, or to `auto` to pick the holiday that is running today.
+#   When the chosen holiday has ended (or none is running, with auto), the list falls back
+#   to `general` and its plain dev deals branding. Switching the season is this one line.
+#
+# Each section:
+#   id        what a deal file names in its `section:` line
+#   title     the heading in the README and on the page
+#   short     the word used in sentences ("the Christmas deals")
+#   starts    a deal must be running at some point between starts and ends to be listed here
+#   ends      after this day the section and its deals drop off by themselves
+#   order     where it sits, lowest first
+#   campaign  the utm_campaign on links out to sellers
+#   banner    the picture at the top of the README while this section leads
+#   blurb     one line under the heading on dev.express
+#
+# general has no window: an offer that is not tied to a holiday, listed until its own end date.
+# Holiday windows are real dates, so next year's are added here when the year turns.
+
+current: christmas
+
+sections:
+  - id: christmas
+    title: Christmas deals
+    short: Christmas
+    starts: 2026-12-10
+    ends: 2026-12-26
+    order: 1
+    campaign: christmas-2026
+    banner: assets/banner-christmas.png
+    blurb: Offers running over Christmas.
+  - id: new-year
+    title: New Year deals
+    short: New Year
+    starts: 2026-12-26
+    ends: 2027-01-07
+    order: 2
+    campaign: new-year-2027
+    banner: assets/banner-new-year.png
+    blurb: Offers for the start of the year.
+  - id: general
+    title: Deals all year
+    short: all year
+    order: 3
+    campaign: dev-deals
+    banner: assets/banner-general.png
+    blurb: Offers that are not tied to a holiday.

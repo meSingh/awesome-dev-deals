@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add a deal with a pull request (recommended)
+    url: https://github.com/meSingh/awesome-dev-deals#add-your-deal
+    about: One small file, set up for you by a link in the README. You are listed as a contributor once it is merged.
