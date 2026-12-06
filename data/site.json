@@ -13,8 +13,8 @@
    "title": "Christmas deals",
    "short": "Christmas",
    "blurb": "Offers running over Christmas.",
-   "starts": "2026-12-10",
-   "ends": "2026-12-26"
+   "starts": "2026-12-01",
+   "ends": "2026-12-25"
   },
   {
    "id": "new-year",
@@ -22,7 +22,7 @@
    "short": "New Year",
    "blurb": "Offers for the start of the year.",
    "starts": "2026-12-26",
-   "ends": "2027-01-07"
+   "ends": "2027-01-02"
   },
   {
    "id": "general",
@@ -558,5 +558,7 @@
    "image": "https://whizi.io/og/pricing.png",
    "logo": "https://whizi.io/icon-512.png"
   }
- ]
+ ],
+ "missed": [],
+ "ended": []
 }

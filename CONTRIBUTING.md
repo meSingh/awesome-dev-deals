@@ -37,7 +37,7 @@ Please do not edit `README.md` or `data/site.json`: both are written from the fi
 A deal is listed when all of these hold:
 
 - **It is a real deal** on a product a developer would use, stated on the page you link to.
-- **It is in the right section.** The sections and their dates are in [`sections.yml`](sections.yml). A Christmas or New Year deal has to be running at some point during that holiday (Christmas: 10 to 26 December, New Year: 26 December to 7 January). Anything else goes under `general`.
+- **It is in the right section.** The sections and their dates are in [`sections.yml`](sections.yml). A Christmas or New Year deal has to be running at some point during that holiday (Christmas: 1 to 25 December, New Year: 26 December to 2 January). Anything else goes under `general`.
 - **The link is the seller's own https page.** Link shorteners and affiliate networks are refused. Referral and tracking parameters (`ref`, `via`, `aff`, `utm_*` and similar) are removed from the stored link.
 - **The dates are real.** Start and end in `YYYY-MM-DD`. The end date can be left empty if the deal has none. The deal has not ended, and a holiday deal lasts no longer than 60 days.
 - **The discount is specific.** "40% off annual plans" or "$50 off", in 60 characters or fewer. A percentage must be between 1 and 100.

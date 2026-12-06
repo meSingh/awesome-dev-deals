@@ -303,7 +303,42 @@ test('a holiday deal leaves the list when the holiday ends, even if the offer ru
   assert.equal(status(d, '2026-12-06'), 'upcoming');
   assert.equal(status(d, '2026-12-20'), 'live');
   assert.equal(status(d, '2026-12-27'), 'ended');
-  assert.equal(status({ section: 'christmas', starts: '2026-12-15', ends: '' }, '2026-12-26'), 'live');
+  assert.equal(status({ section: 'christmas', starts: '2026-12-15', ends: '' }, '2026-12-25'), 'live');
+  assert.equal(status({ section: 'christmas', starts: '2026-12-15', ends: '' }, '2026-12-26'), 'ended');
   assert.equal(status({ section: 'general', starts: '2026-12-01', ends: '' }, '2028-01-01'), 'live');
   assert.equal(status({ section: 'general', starts: '2026-12-01', ends: '2027-02-01' }, '2027-02-02'), 'ended');
+});
+
+test('the list switches its season by itself: Christmas, then New Year, then plain dev deals after 2 Jan', () => {
+  const at = (day) => currentSection(day).id;
+  assert.equal(at('2026-12-07'), 'christmas');
+  assert.equal(at('2026-12-25'), 'christmas');
+  assert.equal(at('2026-12-26'), 'new-year');
+  assert.equal(at('2027-01-02'), 'new-year');
+  assert.equal(at('2027-01-03'), 'general');
+  assert.deepEqual(openSections('2026-12-26').map((s) => s.id), ['new-year', 'general']);
+  assert.deepEqual(openSections('2027-01-03').map((s) => s.id), ['general']);
+});
+
+test('finished holidays move to the bottom as deals you missed, newest first', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const { readFileSync, writeFileSync } = await import('node:fs');
+  const root = new URL('..', import.meta.url);
+  const keep = ['README.md', 'data/site.json'].map((f) => [f, readFileSync(new URL(f, root), 'utf8')]);
+  try {
+    execFileSync('node', ['scripts/build.mjs'], { cwd: root, env: { ...process.env, LIST_DATE: '2027-01-03' } });
+    const site = JSON.parse(readFileSync(new URL('data/site.json', root), 'utf8'));
+    assert.equal(site.season.id, 'general');
+    assert.deepEqual(site.sections.map((s) => s.id), ['general']);
+    // Holidays in the order they finished, newest first, and the all-year deals last.
+    const order = ['new-year', 'christmas', 'general'];
+    const ids = site.missed.map((s) => s.id);
+    assert.deepEqual(ids, order.filter((id) => ids.includes(id)));
+    assert.ok(site.ended.every((d) => d.ended && d.ended < '2027-01-03' && ids.includes(d.section)));
+    const readme = readFileSync(new URL('README.md', root), 'utf8');
+    if (site.ended.length) assert.ok(readme.indexOf('## Deals you missed') > readme.indexOf('## Deals all year'));
+    else assert.ok(!readme.includes('## Deals you missed'));
+  } finally {
+    for (const [f, text] of keep) writeFileSync(new URL(f, root), text);
+  }
 });

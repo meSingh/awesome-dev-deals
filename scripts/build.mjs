@@ -59,6 +59,22 @@ for (const s of open) {
   blocks.push(parts.join('\n\n'));
 }
 
+// Deals that have ended stay at the bottom under "Deals you missed", like the Black Friday list.
+// A holiday that is over moves there as a whole, most recent first, then the all-year deals whose
+// own end date has passed. A deal's end is its own date or its holiday's close, whichever is first.
+const ended = deals.filter((d) => status(d, now) === 'ended');
+const endOf = (d) => { const s = SECTIONS.find((x) => x.id === d.section); return [d.ends, s?.ends].filter(Boolean).sort()[0] || ''; };
+const missedGroups = SECTIONS
+  .filter((s) => ended.some((d) => d.section === s.id))
+  .sort((a, b) => (Boolean(b.ends) - Boolean(a.ends)) || (b.ends || '').localeCompare(a.ends || ''))
+  .map((s) => ({ section: s, deals: ended.filter((d) => d.section === s.id).sort((a, b) => endOf(b).localeCompare(endOf(a)) || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' })) }));
+if (ended.length) toc.push('- [Deals you missed](#deals-you-missed): these have ended');
+const missed = ended.length
+  ? `## Deals you missed\n\nThese offers have ended.\n\n` +
+    missedGroups.map(({ section, deals: list }) => `### ${section.ends ? `${section.title} ${year(section)}` : section.title}\n\n| Product | What it is | Deal | Ended |\n|---|---|---|---|\n` +
+      list.map((d) => `| [${md(d.name)}](${link(d)}) | ${md(d.description)} | ${md(d.discount)} | ${endOf(d) ? shortDate(endOf(d)).replace(/ /g, '&nbsp;') : ''} |`).join('\n')).join('\n\n')
+  : '';
+
 // The top of the README follows the season: its banner, title and first line.
 const holiday = season.ends ? season.short : '';
 const visit = inbound(SITE_URL, 'github', '', season.campaign);
@@ -86,8 +102,10 @@ readme = swap(readme, 'stats', stats);
 readme = readme.replace(/\]\(https:\/\/github\.com\/[^)\s]+\/new\/main\/deals\?[^)\s]*\)/g, () => `](${add})`);
 readme = swap(readme, 'toc', toc.join('\n'));
 readme = swap(readme, 'deals', blocks.join('\n\n'));
+readme = swap(readme, 'ended', missed);
 writeFileSync(new URL('README.md', root), readme);
 
+const entry = ({ id, name, url, section, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, section, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) });
 const site = {
   updated: now,
   season: { id: season.id, title: season.title, short: season.short, holiday: Boolean(season.ends), year: year(season) },
@@ -95,7 +113,10 @@ const site = {
   submit: `https://github.com/${REPO}/issues/new?template=submit-deal.yml`,
   submitPr: add,
   categories: CATEGORIES.filter((c) => shown.some((d) => d.category === c.id)).map(({ id, name }) => ({ id, name })),
-  deals: shown.map(({ id, name, url, section, category, discount, code, starts, ends, description, added, own, image, logo, noutm }) => ({ id, name, url, section, category, discount, code, starts, ends, description, added, ...(own ? { own: true } : {}), ...(image ? { image } : {}), ...(logo ? { logo } : {}), ...(noutm ? { noutm: true } : {}) })),
+  deals: shown.map(entry),
+  // What has ended, in the order the page shows it: each finished holiday, then the all-year deals.
+  missed: missedGroups.map(({ section: { id, title, short, ends } }) => ({ id, title: ends ? `${title} ${year({ ends })}` : title, short })),
+  ended: missedGroups.flatMap(({ deals: list }) => list.map((d) => ({ ...entry(d), ended: endOf(d) }))),
 };
 writeFileSync(new URL('data/site.json', root), JSON.stringify(site, null, 1) + '\n');
 console.log(`Built README and data/site.json for the ${season.title} season: ${shown.length} live or upcoming, ${deals.length - shown.length} ended.`);

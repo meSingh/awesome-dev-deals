@@ -1,0 +1,66 @@
+name: Switch the season
+
+# Rebuilds the README and data/site.json once a day, so the list follows the calendar by itself
+# (sections.yml, `current: auto`): Christmas leads until 25 Dec, New Year from 26 Dec to 2 Jan and
+# plain dev deals from 3 Jan. A holiday that is over, and any deal whose end date has passed, moves
+# to the bottom under "Deals you missed". When nothing has changed it commits nothing.
+#
+# It runs just after midnight UTC, and again at 18:35 UTC (just after midnight in India), so the
+# switch lands close to the start of the day. It can also be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "5 0 * * *"
+    - cron: "35 18 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+# Shares the publish run's group: only one thing writes the list at a time.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Check the rules still pass
+        run: node --test test/*.test.mjs
+      - name: Rebuild the README and the site data
+        run: node scripts/build.mjs
+      - name: Commit
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain -- data/site.json README.md)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/site.json README.md
+          git commit -m "Move the list on to today"
+          git push
+      # Same as in publish.yml: ask dev.express to pick the change up now. Without SITE_REPO and
+      # SITE_BUILD_TOKEN the website picks it up at its next hourly look.
+      - name: Tell the website
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.SITE_BUILD_TOKEN }}
+          SITE_REPO: ${{ vars.SITE_REPO }}
+        run: |
+          if [ -z "$GH_TOKEN" ] || [ -z "$SITE_REPO" ]; then
+            echo "::notice::SITE_REPO or SITE_BUILD_TOKEN is not set, so the website picks this up at its next hourly look."
+            exit 0
+          fi
+          gh api -X POST "repos/$SITE_REPO/actions/workflows/listings.yml/dispatches" -f ref=main \
+            || echo "::warning::The website could not be told. It picks this up at its next hourly look."

@@ -2,6 +2,10 @@
 #
 # current: which section leads the README title, the banner and the page on dev.express.
 #   Set it to a section id, or to `auto` to pick the holiday that is running today.
+#   With auto the list switches by itself: Christmas until 25 Dec, New Year from 26 Dec to 2 Jan,
+#   plain dev deals from 3 Jan. The "Switch the season" workflow rebuilds the list every day, so
+#   the switch happens without anyone touching it. A holiday that has ended moves to the bottom
+#   of the README and the page under "Deals you missed".
 #   When the chosen holiday has ended (or none is running, with auto), the list falls back
 #   to `general` and its plain dev deals branding. Switching the season is this one line.
 #
@@ -19,14 +23,14 @@
 # general has no window: an offer that is not tied to a holiday, listed until its own end date.
 # Holiday windows are real dates, so next year's are added here when the year turns.
 
-current: christmas
+current: auto
 
 sections:
   - id: christmas
     title: Christmas deals
     short: Christmas
-    starts: 2026-12-10
-    ends: 2026-12-26
+    starts: 2026-12-01
+    ends: 2026-12-25
     order: 1
     campaign: christmas-2026
     banner: assets/banner-christmas.png
@@ -35,7 +39,7 @@ sections:
     title: New Year deals
     short: New Year
     starts: 2026-12-26
-    ends: 2027-01-07
+    ends: 2027-01-02
     order: 2
     campaign: new-year-2027
     banner: assets/banner-new-year.png
