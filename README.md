@@ -50,13 +50,16 @@ If the list helps you, a star and a share help other developers find it. Your li
 ## Sections
 
 <!-- toc:start -->
-- [Christmas deals](#christmas-deals): none yet
-- [New Year deals](#new-year-deals): none yet
+- [Christmas deals](#christmas-deals)
+  - [AI video, image and voice](#ai-video-image-and-voice) (2)
+  - [Developer tools](#developer-tools) (1)
+- [New Year deals](#new-year-deals)
+  - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools) (2)
-  - [AI video, image and voice](#ai-video-image-and-voice) (1)
-  - [Developer tools](#developer-tools) (3)
-  - [Hosting and cloud](#hosting-and-cloud) (3)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (1)
+  - [Developer tools](#developer-tools-1) (3)
+  - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (2)
   - [SEO and marketing](#seo-and-marketing) (2)
   - [Courses and books](#courses-and-books) (3)
@@ -68,11 +71,27 @@ If the list helps you, a star and a share help other developers find it. Your li
 <!-- deals:start -->
 ## Christmas deals
 
-_No Christmas deals here yet. [Add yours](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A). It is free._
+### AI video, image and voice
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [AI Teleprompter](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Teleprompter app that scrolls your script as you speak, with a floating prompter over other apps and mirror mode | **50% off Pro, first year of annual or lifetime** | 20&nbsp;Nov&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Image3D](https://image3d.io/christmas-deal/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turns images and text into 3D models with STL, 3MF, GLB, OBJ and PLY export; pack credits never expire | **60% off the Christmas pack: 8,000 credits for $79** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://image3d.io/christmas-deal/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+
+### Developer tools
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 ## New Year deals
 
-_No New Year deals here yet. [Add yours](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A). It is free._
+### Hosting and cloud
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | Starts&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ## Deals all year
 

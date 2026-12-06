@@ -90,6 +90,36 @@
    "added": "2026-11-26"
   },
   {
+   "id": "ai-teleprompter",
+   "name": "AI Teleprompter",
+   "url": "https://aiteleprompterapp.com/holiday-sale/",
+   "section": "christmas",
+   "category": "media",
+   "discount": "50% off Pro, first year of annual or lifetime",
+   "code": "",
+   "starts": "2026-11-20",
+   "ends": "2027-01-01",
+   "description": "Teleprompter app that scrolls your script as you speak, with a floating prompter over other apps and mirror mode",
+   "added": "2026-12-07",
+   "image": "https://aiteleprompterapp.com/images/lingan/en/og-20260907.webp",
+   "logo": "https://aiteleprompterapp.com/apple-touch-icon.png"
+  },
+  {
+   "id": "apex-hostmate",
+   "name": "APEX HostMate",
+   "url": "https://apexhostmate.com/deals/year-end-sale",
+   "section": "new-year",
+   "category": "hosting",
+   "discount": "Up to 50% off the first term of Oracle APEX hosting",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "2026-12-31",
+   "description": "Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically",
+   "added": "2026-12-07",
+   "image": "https://apexhostmate.com/assets/og-default.png",
+   "logo": "https://apexhostmate.com/assets/apple-touch-icon.png"
+  },
+  {
    "id": "chemicloud",
    "name": "ChemiCloud",
    "url": "https://chemicloud.com/black-friday-web-hosting-deals",
@@ -164,6 +194,21 @@
    "logo": "https://devutils.com/apple.png"
   },
   {
+   "id": "eventful-pro",
+   "name": "Eventful Pro",
+   "url": "https://wpeventful.com/wordpress-christmas-and-new-year-deals/",
+   "section": "christmas",
+   "category": "dev",
+   "discount": "Up to 70% off yearly and lifetime plans",
+   "code": "",
+   "starts": "2026-12-16",
+   "ends": "2027-01-10",
+   "description": "WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale",
+   "added": "2026-12-07",
+   "image": "https://wpeventful.com/wp-content/uploads/2026/11/eventful-share-wordpress-christmas-and-new-year-deals.webp",
+   "logo": "https://wpeventful.com/wp-content/uploads/2026/07/cropped-eventful-favicon-180x180.png"
+  },
+  {
    "id": "exploring-java-libraries",
    "name": "Exploring Java Libraries",
    "url": "https://leanpub.com/java-libraries-guide-1",
@@ -193,6 +238,21 @@
    "image": "https://gracker.ai/blog/images/black-friday-deals.jpg"
   },
   {
+   "id": "hostiger",
+   "name": "Hostiger",
+   "url": "https://hostiger.com/",
+   "section": "new-year",
+   "category": "hosting",
+   "discount": "Up to 40% off VPS, VDS and hosting",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "2026-12-31",
+   "description": "NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support",
+   "added": "2026-12-07",
+   "image": "https://hostiger.com/assets/images/og-cover.png",
+   "logo": "https://hostiger.com/assets/images/favicon.png"
+  },
+  {
    "id": "hostinger-vps",
    "name": "Hostinger VPS",
    "url": "https://www.hostinger.com/black-friday-vps-deals",
@@ -204,6 +264,19 @@
    "ends": "2026-12-14",
    "description": "KVM virtual private servers with root access",
    "added": "2026-11-26"
+  },
+  {
+   "id": "image3d",
+   "name": "Image3D",
+   "url": "https://image3d.io/christmas-deal/",
+   "section": "christmas",
+   "category": "media",
+   "discount": "60% off the Christmas pack: 8,000 credits for $79",
+   "code": "",
+   "starts": "2026-12-07",
+   "ends": "",
+   "description": "Turns images and text into 3D models with STL, 3MF, GLB, OBJ and PLY export; pack credits never expire",
+   "added": "2026-12-07"
   },
   {
    "id": "labex-pro",
