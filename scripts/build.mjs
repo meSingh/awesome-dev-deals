@@ -2,12 +2,12 @@
 // from the files in deals/ and the sections in sections.yml.
 // Run: node scripts/build.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
-import { CATEGORIES, SECTIONS, md, status, shortDate, anchor, utm, inbound, submitUrl, currentSection, openSections, SITE_URL } from './lib.mjs';
+import { CATEGORIES, SECTIONS, md, status, shortDate, anchor, utm, inbound, submitUrl, currentSection, openSections, SITE_URL, today } from './lib.mjs';
 import { readDeals } from './deals.mjs';
 
 const root = new URL('..', import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
-const now = process.env.LIST_DATE || new Date().toISOString().slice(0, 10);
+const now = process.env.LIST_DATE || today();
 
 const REPO = 'meSingh/awesome-dev-deals';
 const deals = readDeals();

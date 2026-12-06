@@ -5,11 +5,10 @@ name: Switch the season
 # plain dev deals from 3 Jan. A holiday that is over, and any deal whose end date has passed, moves
 # to the bottom under "Deals you missed". When nothing has changed it commits nothing.
 #
-# It runs just after midnight UTC, and again at 18:35 UTC (just after midnight in India), so the
-# switch lands close to the start of the day. It can also be run by hand from the Actions tab.
+# The list keeps India's calendar (scripts/lib.mjs, today), so this runs at 18:35 UTC, five
+# minutes after midnight in India. It can also be run by hand from the Actions tab.
 on:
   schedule:
-    - cron: "5 0 * * *"
     - cron: "35 18 * * *"
   workflow_dispatch:
 

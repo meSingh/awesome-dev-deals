@@ -113,7 +113,9 @@ const BANNED = [
   { reason: 'crypto or get-rich schemes', re: /\b(airdrops?|presale|pre-sale|token sale|memecoins?|shitcoins?|pump (and|&) dump|guaranteed (returns?|profits?|income)|double your (money|crypto|bitcoin)|forex signals?|trading signals?|passive income bot|mlm|ponzi|yield farming|staking rewards|nft (drop|mint))\b/i },
 ];
 
-const today = () => new Date().toISOString().slice(0, 10);
+// The list keeps India's calendar (Asia/Kolkata, UTC+5:30): the season turns over, deals end and
+// "Last updated" changes at midnight there.
+export const today = (at = Date.now()) => new Date(at + 330 * 60 * 1000).toISOString().slice(0, 10);
 
 /** Collapse to one safe line of plain text. Applied to every stored field. */
 export function clean(value, max = 200) {
