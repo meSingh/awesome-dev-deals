@@ -1,0 +1,13 @@
+name: OffSeq Breach
+url: https://breach.offseq.com/
+section: general
+category: Security
+discount: 50% off all plans
+code:
+starts:
+ends:
+description: Monitors leak datasets and forums for credentials tied to your domains and sends alerts
+image:
+logo:
+relation:
+added: 2026-11-26

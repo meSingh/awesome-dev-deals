@@ -1,0 +1,15 @@
+name: HOL Guard
+url: https://hol.org/guard
+section: general
+category: Developer tools
+discount: 30% off
+code: PROTECT-YOUR-AGENT
+starts: 2026-11-25
+ends:
+description: A firewall for any AI agent that checks agent tool calls before they run
+image: https://hol.org/guard/og/landing
+logo: https://hol.org/points/apple-touch-icon.png
+relation: I built it or work on it
+added: 2026-11-30
+submitter: wondermuse
+source: #125
