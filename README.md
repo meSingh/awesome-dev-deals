@@ -29,7 +29,7 @@ I wanted one place for the deals I would use as a developer, all through the yea
 
 The same deals are easier to get through on the website. Search by name, filter by category, sort by what ends soonest and open any product on its own page.
 
-<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals"><img src="assets/site-preview.png" alt="The deals page on dev.express: a search box, category filters and the deals grouped by holiday" width="100%"></a>
+<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals"><picture><source media="(prefers-color-scheme: light)" srcset="assets/site-preview-light.png"><img src="assets/site-preview-dark.png" alt="The deals page on dev.express: a search box, category filters and the deals grouped by holiday" width="100%"></picture></a>
 
 ## Add your deal
 
