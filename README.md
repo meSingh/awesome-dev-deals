@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- header:start -->
-<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026"><img src="assets/banner-christmas.png" alt="Christmas Dev Deals 2026 on AI and developer tools, by dev.express" width="100%"></a>
+<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-christmas-light.png"><img src="assets/banner-christmas.png" alt="Christmas Dev Deals 2026 on AI and developer tools, by dev.express" width="100%"></picture></a>
 
 # Christmas Dev Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026)
 

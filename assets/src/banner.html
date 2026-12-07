@@ -18,8 +18,12 @@
 .by{margin-top:18px;font:700 19px/1 'JetBrains Mono',monospace;color:#ff7a1a}.gl{position:absolute;right:26px;bottom:8px;width:132px;height:132px;transform:rotate(6deg)}
 .og{height:640px}.og .gl{width:170px;height:170px;right:40px;bottom:30px}.og .l{top:190px}.og .pt{font-size:104px}.og .yr{left:630px;top:162px;font-size:38px}.og .pun{font-size:44px;margin-top:44px}.og .s{font-size:40px;max-width:640px}.og .win{top:250px;right:48px}.og .x{display:none}
 .yr[hidden]{display:none}
+/* Padded and rounded so the card sits clear of the page edge on GitHub's light and dark themes: banner.html?t=light */
+.gl{z-index:2}.w .gl{right:44px;bottom:22px}.w{display:inline-block;padding:28px;background:#0d1117}.w.light{background:#ffffff}
+.w .b{border-radius:26px;box-shadow:0 0 0 1px rgba(255,255,255,.07)}.w.light .b{box-shadow:none}
 </style>
-<div class="b" id="b">
+<div class="w" id="w"><div class="b" id="b">
+ <img class="gl" id="gl" alt="">
  <div id="deco"></div>
  <span class="dot" style="left:26px;bottom:26px;background:#ffd166"></span>
  <span class="dot" style="right:30px;top:26px;background:#ff7a1a"></span>
@@ -27,9 +31,10 @@
  <div class="l"><div class="pt" id="tag"></div><div class="s"><b>AI and developer tools.</b></div><div class="by">dev.express/deals</div></div>
  <div class="yr" id="yr"></div>
  <div class="win"><div class="bar"><i></i><i></i><i></i><span>~/deals</span></div><div class="tc" id="tc"></div></div>
-</div>
-<img class="gl" id="gl" alt="">
+</div></div>
 <script>
+if (new URLSearchParams(location.search).get('t') === 'light') document.getElementById('w').classList.add('light');
+
 // One banner, three seasons: banner.html?v=christmas | new-year | general. Add &og=1 for the social card size.
 const q = new URLSearchParams(location.search);
 const V = {
@@ -50,5 +55,5 @@ document.getElementById('deco').innerHTML = v.deco.map(([t, x, y, size, color, r
   : `<span class="c${y > 200 ? ' x' : ''}" style="left:${x}px;top:${y}px;font-size:${size}px;color:${color};transform:rotate(${r}deg)">${t}</span>`).join('');
 if (q.get('og')) document.getElementById('b').classList.add('og');
 // The year sits on the end of the price tag, however long the season's name is.
-document.fonts.ready.then(() => { if (v.yr) { const t = document.getElementById('tag').getBoundingClientRect(); yr.style.left = `${Math.round(t.right - 64)}px`; yr.style.top = `${Math.round(t.top - 14)}px`; } document.body.dataset.ready = '1'; });
+document.fonts.ready.then(() => { if (v.yr) { const t = document.getElementById('tag').getBoundingClientRect(); const o = document.getElementById('b').getBoundingClientRect(); yr.style.left = `${Math.round(t.right - o.left - 64)}px`; yr.style.top = `${Math.round(t.top - o.top - 14)}px`; } document.body.dataset.ready = '1'; });
 </script>

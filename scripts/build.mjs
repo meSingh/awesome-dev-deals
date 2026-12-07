@@ -84,7 +84,7 @@ const missed = ended.length
 const holiday = season.ends ? season.short : '';
 const visit = inbound(SITE_URL, 'github', '', season.campaign);
 const header = [
-  `<a href="${visit}"><img src="${season.banner || 'assets/banner-general.png'}" alt="${holiday ? `${holiday} Dev Deals ${year(season)}` : 'Dev Deals'} on AI and developer tools, by dev.express" width="100%"></a>`,
+  `<a href="${visit}"><picture><source media="(prefers-color-scheme: light)" srcset="${(season.banner || 'assets/banner-general.png').replace(/\.png$/, '-light.png')}"><img src="${season.banner || 'assets/banner-general.png'}" alt="${holiday ? `${holiday} Dev Deals ${year(season)}` : 'Dev Deals'} on AI and developer tools, by dev.express" width="100%"></picture></a>`,
   '',
   `# ${holiday ? `${holiday} ` : ''}Dev Deals by [dev.express](${inbound('https://dev.express/', 'github', '', season.campaign)})`,
   '',
