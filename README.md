@@ -51,22 +51,25 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 <!-- toc:start -->
 - [Christmas deals](#christmas-deals)
+  - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (2)
   - [Developer tools](#developer-tools) (1)
+  - [SEO and marketing](#seo-and-marketing) (1)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (2)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
-  - [AI tools](#ai-tools) (6)
-  - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
+  - [AI tools](#ai-tools-1) (6)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (9)
   - [Developer tools](#developer-tools-1) (9)
   - [Hosting and cloud](#hosting-and-cloud-1) (5)
-  - [Email](#email) (6)
+  - [Email](#email) (7)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
-  - [SEO and marketing](#seo-and-marketing) (4)
+  - [SEO and marketing](#seo-and-marketing-1) (4)
   - [Courses and books](#courses-and-books) (9)
   - [Productivity](#productivity) (5)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (11)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (11)
   - [Security](#security) (3)
 <!-- toc:end -->
 
@@ -74,6 +77,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-light.png" alt="" width="100%"></picture>
 
 ## Christmas deals
+
+### AI tools
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Fluent](https://fluentmac.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac assistant that brings AI models into any app or browser tab, using your own API keys or an AI plan you already pay for | **25% off** with code `SANTA` | 7&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://fluentmac.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 ### AI video, image and voice
 
@@ -87,6 +96,19 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+
+### SEO and marketing
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Right Suite](https://www.rightsuite.co/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Tests your price, landing page copy, audience and ads on simulated buyers so founders can see what to change before a launch | **Up to 48% off credit packs** | 7&nbsp;Dec&nbsp;to&nbsp;25&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.rightsuite.co/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+
+### Mac and desktop apps
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | **30% off the first payment on any Pro plan** with code `HOLIDAY` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | **Lifetime license at half price, $9.99 instead of $19.99** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 
@@ -118,6 +140,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [AVE AI Video Editor](https://www.aivideoeditor.app/pro/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac video editor for recording screen demos, cutting them by editing the transcript and adding captions with AI help | **30% off AVE Pro Lifetime** |  | [Get&nbsp;the&nbsp;deal](https://www.aivideoeditor.app/pro/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Fliki](https://fliki.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An online tool that turns scripts, articles and slides into videos with AI voiceovers in many languages | **50% off annual Standard and Premium plans** with code `FLIKIBFCM50` |  | [Get&nbsp;the&nbsp;deal](https://fliki.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI image and video generator with an API for developers | **40% off your first payment** |  | [Get&nbsp;the&nbsp;deal](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [InVideo](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI video generator that creates videos from text prompts using several video models | **Up to 60% off** |  | [Get&nbsp;the&nbsp;deal](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -156,6 +179,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [beehiiv](https://www.beehiiv.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A newsletter platform for writing, sending and growing a newsletter, with a website, paid subscriptions and an ad network | **20% off any annual plan** with code `BFCM2026` |  | [Get&nbsp;the&nbsp;deal](https://www.beehiiv.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Broadcast](https://sendbroadcast.net/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Self-hosted software for newsletters, automated sequences and transactional email that you install on your own server for a one-time fee | **$100 off the Regular License** with code `DEC26OFF` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://sendbroadcast.net/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MailBluster](https://mailbluster.com/offer?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing app that sends newsletters and campaigns through your own Amazon SES or SMTP account | **90% off yearly Pro and Executive plans** with code `MBBFCM26` |  | [Get&nbsp;the&nbsp;deal](https://mailbluster.com/offer?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MailerLite](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing platform with automation, landing pages and an API | **26% off an annual plan** with code `LITEFRIDAY26` | 17&nbsp;Nov&nbsp;to&nbsp;18&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MailSketch](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email builder with 1,200+ templates, a brand kit and pre-send checks; exports HTML for Mailchimp, Klaviyo, Brevo and others | **Lifetime plans from $99 one-time** |  | [Get&nbsp;the&nbsp;deal](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |

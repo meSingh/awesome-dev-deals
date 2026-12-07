@@ -1,0 +1,14 @@
+name: Mopup
+url: https://mopup.online/
+section: christmas
+category: Mac and desktop apps
+discount: Lifetime license at half price, $9.99 instead of $19.99
+code:
+starts: 2026-12-07
+ends: 2026-12-31
+description: A Mac cleanup app that finds build caches, old node_modules, merged git worktrees and Docker data and explains each item before removing it
+image:
+logo:
+relation: No relation
+added: 2026-12-07
+submitter: meSingh
