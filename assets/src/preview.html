@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* The "Browse them on dev.express" strip in the README: the search box, one row of chips and the button.
+   preview.html?t=dark|light */
+.w{display:inline-block;padding:16px;background:#0d1117}
+.p{width:1280px;height:170px;position:relative;overflow:hidden;border-radius:22px;background:#131110;box-shadow:0 0 0 1px rgba(255,255,255,.07);font-family:'Bricolage Grotesque',sans-serif;
+  --txt:#fbf3e6;--mute:#8d8277;--field:#1d1917;--edge:#3a332e;--chip:#1d1917}
+.light .w,.w.light{background:#ffffff}
+.w.light .p{background:#fbf3e6;box-shadow:inset 0 0 0 2px #efe2cf;--txt:#131110;--mute:#8a7d6f;--field:#ffffff;--edge:#e4d8c6;--chip:#ffffff}
+.s{position:absolute;left:28px;top:24px;width:768px;height:62px;white-space:nowrap;display:flex;align-items:center;gap:16px;padding:0 20px;background:var(--field);border:2px solid var(--edge);border-radius:16px;font-weight:500;font-size:24px;color:var(--mute);letter-spacing:-.01em}
+.light .s{box-shadow:0 10px 24px -14px rgba(70,45,20,.35)}
+.s svg{flex:none}.s kbd{margin-left:auto;font:700 16px/1 'JetBrains Mono',monospace;color:var(--mute);border:2px solid var(--edge);border-radius:7px;padding:5px 9px}
+.btn{position:absolute;right:28px;top:24px;height:62px;width:436px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:12px;background:#ff7a1a;color:#131110;border-radius:16px;font:800 25px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.025em}
+.light .btn{box-shadow:0 12px 24px -12px rgba(214,90,0,.55)}
+.chips{position:absolute;left:28px;right:28px;top:106px;display:flex;gap:10px;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+.chips span{flex:none;height:42px;display:flex;align-items:center;padding:0 18px;border-radius:12px;border:2px solid var(--edge);background:var(--chip);color:var(--txt);font-weight:700;font-size:19px;letter-spacing:-.01em}
+.chips .on{background:#ff7a1a;border-color:#ff7a1a;color:#131110}
+</style>
+<div class="w" id="w"><div class="p">
+ <div class="s"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>What are you shopping for? Try hosting, Laravel, video<kbd>/</kbd></div>
+ <div class="btn">Browse the deals on dev.express <span>→</span></div>
+ <div class="chips"><span class="on">All</span><span>AI tools</span><span>AI video, image and voice</span><span>Developer tools</span><span>Hosting and cloud</span><span>Email</span><span>Design and UI</span><span>Starter kits</span><span>Courses and books</span><span>Mac and desktop apps</span></div>
+</div></div>
+<script>
+if (new URLSearchParams(location.search).get('t') === 'light') document.getElementById('w').classList.add('light');
+document.fonts.ready.then(() => { document.body.dataset.ready = '1'; });
+</script>
