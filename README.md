@@ -9,7 +9,7 @@ Christmas 2026 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 7 Dec 2026
+Last updated 8 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -61,15 +61,16 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (9)
   - [Developer tools](#developer-tools-1) (9)
-  - [Hosting and cloud](#hosting-and-cloud-1) (5)
+  - [Hosting and cloud](#hosting-and-cloud-1) (4)
   - [Email](#email) (7)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (4)
-  - [Courses and books](#courses-and-books) (9)
-  - [Productivity](#productivity) (5)
+  - [Courses and books](#courses-and-books) (6)
+  - [Productivity](#productivity) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (11)
   - [Security](#security) (3)
+- [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
 
 <!-- deals:start -->
@@ -167,7 +168,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Web hosting, managed WordPress hosting, reseller hosting and cloud VPS | **Up to 88% off hosting, from $1.49/mo on 36-month plans** | 27&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Cloudflare for Startups](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding | **$10k in credits, up to $350k for funded startups** |  | [Get&nbsp;the&nbsp;deal](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [DeployHQ](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Deployment service that builds and ships code from Git repositories to your servers | **50% off for 3 months** |  | [Get&nbsp;the&nbsp;deal](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | KVM virtual private servers with root access | **Up to 70% off VPS hosting** | 19&nbsp;Oct&nbsp;to&nbsp;14&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -219,10 +219,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Ardan Labs](https://www.ardanlabs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Training in Go, Rust, Kubernetes and AI systems engineering, self-paced and live | **Self-paced bundles 40% off, live workshops 25% off** |  | [Get&nbsp;the&nbsp;deal](https://www.ardanlabs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Dataquest](https://www.dataquest.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Online courses in Python, SQL and data science where you learn by writing code in the browser | **57% off the Lifetime Premium plan** |  | [Get&nbsp;the&nbsp;deal](https://www.dataquest.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Educative](https://www.educative.io/black-friday-sale?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Interactive text-based courses, skill paths and cloud labs for software engineers, with a focus on system design and interview prep | **69% off annual plans** | 28&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.educative.io/black-friday-sale?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Exploring Java Libraries](https://leanpub.com/java-libraries-guide-1?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A two volume guide to 450+ Java libraries with practical examples and projects | **50% off both volumes, $10 each** with code `BLACKFRIDAY50` | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://leanpub.com/java-libraries-guide-1?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [LabEx Pro](https://labex.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud | **50% off 2 years, $99.90 one-time** with code `2026BF50` | 15&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://labex.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Mastering Laravel Testing](https://masteringlaravel.io/courses/testing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Course on testing Laravel applications | **$149 instead of $249** | Until&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://masteringlaravel.io/courses/testing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pluralsight](https://www.pluralsight.com/get-started?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Video course library covering software development, cloud, security and AI | **60% off new individual plans, 30% off new Team plans** |  | [Get&nbsp;the&nbsp;deal](https://www.pluralsight.com/get-started?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Securing Laravel](https://securinglaravel.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Subscription newsletter with monthly in-depth Laravel security articles | **25% off a new Premium subscription** |  | [Get&nbsp;the&nbsp;deal](https://securinglaravel.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Zero To Mastery](https://zerotomastery.io/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Online academy with courses and career paths in programming, AI, cloud and DevOps | **66% off annual membership** with code `BFCM26` |  | [Get&nbsp;the&nbsp;deal](https://zerotomastery.io/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -231,7 +228,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [DeskTime](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Time tracking app for teams that records hours, projects and app usage automatically | **50% off annual plans for teams of 5 or more** with code `DTBF50` | 27&nbsp;Nov&nbsp;to&nbsp;7&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Krisp](https://krisp.ai/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI meeting assistant with noise cancellation, transcription and meeting notes | **55% off annual plans** with code `KRISPBF2026` |  | [Get&nbsp;the&nbsp;deal](https://krisp.ai/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MeetGeek](https://meetgeek.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI meeting recorder that transcribes calls and produces summaries and action items | **30% off Pro and Business for 12 months** with code `BLACKFRIDAY2026` |  | [Get&nbsp;the&nbsp;deal](https://meetgeek.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Otter.ai](https://otter.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI meeting note-taker that records, transcribes and summarises calls | **50% off Pro annual** with code `BANBF26PROA50OFF` |  | [Get&nbsp;the&nbsp;deal](https://otter.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -263,7 +259,21 @@ If the list helps you, a star and a share help other developers find it. Your li
 <!-- deals:end -->
 
 <!-- ended:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-missed-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-missed-light.png" alt="" width="100%"></picture>
 
+## Deals you missed
+
+These offers have ended.
+
+### Deals all year
+
+| Product | What it is | Deal | Ended |
+|---|---|---|---|
+| [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Web hosting, managed WordPress hosting, reseller hosting and cloud VPS | Up to 88% off hosting, from $1.49/mo on 36-month plans | 7&nbsp;Dec |
+| [DeskTime](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Time tracking app for teams that records hours, projects and app usage automatically | 50% off annual plans for teams of 5 or more | 7&nbsp;Dec |
+| [Educative](https://www.educative.io/black-friday-sale?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Interactive text-based courses, skill paths and cloud labs for software engineers, with a focus on system design and interview prep | 69% off annual plans | 7&nbsp;Dec |
+| [LabEx Pro](https://labex.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud | 50% off 2 years, $99.90 one-time | 7&nbsp;Dec |
+| [Mastering Laravel Testing](https://masteringlaravel.io/courses/testing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Course on testing Laravel applications | $149 instead of $249 | 7&nbsp;Dec |
 <!-- ended:end -->
 
 ---

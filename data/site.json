@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -222,21 +222,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": "chemicloud",
-   "name": "ChemiCloud",
-   "url": "https://chemicloud.com/black-friday-web-hosting-deals",
-   "section": "general",
-   "category": "hosting",
-   "discount": "Up to 88% off hosting, from $1.49/mo on 36-month plans",
-   "code": "",
-   "starts": "2026-11-27",
-   "ends": "2026-12-07",
-   "description": "Web hosting, managed WordPress hosting, reseller hosting and cloud VPS",
-   "added": "2026-11-27",
-   "image": "https://chemicloud.com/templates/lagom2/assets/img/page-manager/%20Black-Friday-2026-Sale.png",
-   "logo": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-180.png"
-  },
-  {
    "id": "clipbook",
    "name": "ClipBook",
    "url": "https://clipbook.app/",
@@ -321,21 +306,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "desktime",
-   "name": "DeskTime",
-   "url": "https://desktime.com/pricing",
-   "section": "general",
-   "category": "productivity",
-   "discount": "50% off annual plans for teams of 5 or more",
-   "code": "DTBF50",
-   "starts": "2026-11-27",
-   "ends": "2026-12-07",
-   "description": "Time tracking app for teams that records hours, projects and app usage automatically",
-   "added": "2026-11-27",
-   "image": "https://desktime.com/static/og/pricing.png",
-   "logo": "https://desktime.com/favicon/apple-touch-icon.png"
-  },
-  {
    "id": "devutils",
    "name": "DevUtils",
    "url": "https://devutils.com/pricing/",
@@ -349,20 +319,6 @@
    "added": "2026-11-27",
    "image": "https://devutils.com/social-poster.png",
    "logo": "https://devutils.com/apple.png"
-  },
-  {
-   "id": "educative",
-   "name": "Educative",
-   "url": "https://www.educative.io/black-friday-sale",
-   "section": "general",
-   "category": "learn",
-   "discount": "69% off annual plans",
-   "code": "",
-   "starts": "2026-11-28",
-   "ends": "2026-12-07",
-   "description": "Interactive text-based courses, skill paths and cloud labs for software engineers, with a focus on system design and interview prep",
-   "added": "2026-11-28",
-   "image": "https://www.educative.io/v2api/editorpage/4732114098323456/image/4532161023442944"
   },
   {
    "id": "eventful-pro",
@@ -614,19 +570,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "labex-pro",
-   "name": "LabEx Pro",
-   "url": "https://labex.io/pricing",
-   "section": "general",
-   "category": "learn",
-   "discount": "50% off 2 years, $99.90 one-time",
-   "code": "2026BF50",
-   "starts": "2026-11-15",
-   "ends": "2026-12-07",
-   "description": "Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud",
-   "added": "2026-11-27"
-  },
-  {
    "id": "lottiefiles",
    "name": "LottieFiles",
    "url": "https://lottiefiles.com/pricing",
@@ -695,19 +638,6 @@
    "added": "2026-11-28",
    "image": "https://makerkit.dev/assets/images/makerkit.webp",
    "logo": "https://makerkit.dev/images/favicon/apple-touch-icon.png"
-  },
-  {
-   "id": "mastering-laravel-testing",
-   "name": "Mastering Laravel Testing",
-   "url": "https://masteringlaravel.io/courses/testing",
-   "section": "general",
-   "category": "learn",
-   "discount": "$149 instead of $249",
-   "code": "",
-   "starts": "",
-   "ends": "2026-12-07",
-   "description": "Course on testing Laravel applications",
-   "added": "2026-11-26"
   },
   {
    "id": "meetgeek",
@@ -1268,6 +1198,88 @@
    "added": "2026-11-26"
   }
  ],
- "missed": [],
- "ended": []
+ "missed": [
+  {
+   "id": "general",
+   "title": "Deals all year",
+   "short": "all year"
+  }
+ ],
+ "ended": [
+  {
+   "id": "chemicloud",
+   "name": "ChemiCloud",
+   "url": "https://chemicloud.com/black-friday-web-hosting-deals",
+   "section": "general",
+   "category": "hosting",
+   "discount": "Up to 88% off hosting, from $1.49/mo on 36-month plans",
+   "code": "",
+   "starts": "2026-11-27",
+   "ends": "2026-12-07",
+   "description": "Web hosting, managed WordPress hosting, reseller hosting and cloud VPS",
+   "added": "2026-11-27",
+   "image": "https://chemicloud.com/templates/lagom2/assets/img/page-manager/%20Black-Friday-2026-Sale.png",
+   "logo": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-180.png",
+   "ended": "2026-12-07"
+  },
+  {
+   "id": "desktime",
+   "name": "DeskTime",
+   "url": "https://desktime.com/pricing",
+   "section": "general",
+   "category": "productivity",
+   "discount": "50% off annual plans for teams of 5 or more",
+   "code": "DTBF50",
+   "starts": "2026-11-27",
+   "ends": "2026-12-07",
+   "description": "Time tracking app for teams that records hours, projects and app usage automatically",
+   "added": "2026-11-27",
+   "image": "https://desktime.com/static/og/pricing.png",
+   "logo": "https://desktime.com/favicon/apple-touch-icon.png",
+   "ended": "2026-12-07"
+  },
+  {
+   "id": "educative",
+   "name": "Educative",
+   "url": "https://www.educative.io/black-friday-sale",
+   "section": "general",
+   "category": "learn",
+   "discount": "69% off annual plans",
+   "code": "",
+   "starts": "2026-11-28",
+   "ends": "2026-12-07",
+   "description": "Interactive text-based courses, skill paths and cloud labs for software engineers, with a focus on system design and interview prep",
+   "added": "2026-11-28",
+   "image": "https://www.educative.io/v2api/editorpage/4732114098323456/image/4532161023442944",
+   "ended": "2026-12-07"
+  },
+  {
+   "id": "labex-pro",
+   "name": "LabEx Pro",
+   "url": "https://labex.io/pricing",
+   "section": "general",
+   "category": "learn",
+   "discount": "50% off 2 years, $99.90 one-time",
+   "code": "2026BF50",
+   "starts": "2026-11-15",
+   "ends": "2026-12-07",
+   "description": "Browser-based hands-on labs for Linux, DevOps, cybersecurity, and cloud",
+   "added": "2026-11-27",
+   "ended": "2026-12-07"
+  },
+  {
+   "id": "mastering-laravel-testing",
+   "name": "Mastering Laravel Testing",
+   "url": "https://masteringlaravel.io/courses/testing",
+   "section": "general",
+   "category": "learn",
+   "discount": "$149 instead of $249",
+   "code": "",
+   "starts": "",
+   "ends": "2026-12-07",
+   "description": "Course on testing Laravel applications",
+   "added": "2026-11-26",
+   "ended": "2026-12-07"
+  }
+ ]
 }
