@@ -89,7 +89,6 @@ const header = [
   `# ${holiday ? `${holiday} ` : ''}Dev Deals by [dev.express](${inbound('https://dev.express/', 'github', '', season.campaign)})`,
   '',
   `${holiday ? `${holiday} ${year(season)} deals` : 'Deals'} on AI and developer tools.`,
-  'Grab a code, save some money, get back to building.',
 ].join('\n');
 
 // No count here: a headline number reads as a boast, and a small one as an empty shop.
