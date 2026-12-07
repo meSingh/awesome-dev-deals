@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- header:start -->
-<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026"><img src="assets/banner-christmas.png" alt="Christmas 2026 deals on AI and developer tools, by dev.express" width="100%"></a>
+<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026"><img src="assets/banner-christmas.png" alt="Christmas Dev Deals 2026 on AI and developer tools, by dev.express" width="100%"></a>
 
-# Christmas Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026)
+# Christmas Dev Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026)
 
 Christmas 2026 deals on AI and developer tools.
 Grab a code, save some money, get back to building.
@@ -71,6 +71,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 <!-- toc:end -->
 
 <!-- deals:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-light.png" alt="" width="100%"></picture>
+
 ## Christmas deals
 
 ### AI video, image and voice
@@ -86,6 +88,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | Starts&nbsp;16&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
+
 ## New Year deals
 
 ### Hosting and cloud
@@ -94,6 +98,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-general-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-general-light.png" alt="" width="100%"></picture>
 
 ## Deals all year
 

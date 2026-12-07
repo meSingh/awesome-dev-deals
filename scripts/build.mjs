@@ -33,6 +33,11 @@ const offer = (d) => `**${md(d.discount)}**${d.code ? ` with code \`${d.code.rep
 const seen = {};
 const slugOnce = (text) => { const a = anchor(text); const n = seen[a] ?? 0; seen[a] = n + 1; return n ? `${a}-${n}` : a; };
 const add = submitUrl(REPO);
+// A full-width strip opens each section, in the banner's look, with a light and a dark version so it
+// sits right in either GitHub theme. The heading under it keeps the anchor the contents link to.
+// Made from assets/src/divider.html. Absolute addresses, because GitHub does not resolve relative ones in srcset everywhere.
+const RAW = `https://raw.githubusercontent.com/${REPO}/main/assets`;
+const divider = (id) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${RAW}/divider-${id}-dark.png"><img src="${RAW}/divider-${id}-light.png" alt="" width="100%"></picture>`;
 
 const blocks = [];
 const toc = [];
@@ -41,10 +46,10 @@ for (const s of open) {
   const head = slugOnce(s.title);
   if (!mine.length) {
     toc.push(`- [${s.title}](#${head}): none yet`);
-    blocks.push(`## ${s.title}\n\n_No ${s.ends ? `${s.short} ` : ''}deals here yet. [Add yours](${add}). It is free._`);
+    blocks.push(`${divider(s.id)}\n\n## ${s.title}\n\n_No ${s.ends ? `${s.short} ` : ''}deals here yet. [Add yours](${add}). It is free._`);
     continue;
   }
-  const parts = [`## ${s.title}`];
+  const parts = [divider(s.id), `## ${s.title}`];
   const sub = [];
   for (const c of CATEGORIES) {
     const rows = mine.filter((d) => d.category === c.id);
@@ -70,7 +75,7 @@ const missedGroups = SECTIONS
   .map((s) => ({ section: s, deals: ended.filter((d) => d.section === s.id).sort((a, b) => endOf(b).localeCompare(endOf(a)) || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' })) }));
 if (ended.length) toc.push('- [Deals you missed](#deals-you-missed): these have ended');
 const missed = ended.length
-  ? `## Deals you missed\n\nThese offers have ended.\n\n` +
+  ? `${divider('missed')}\n\n## Deals you missed\n\nThese offers have ended.\n\n` +
     missedGroups.map(({ section, deals: list }) => `### ${section.ends ? `${section.title} ${year(section)}` : section.title}\n\n| Product | What it is | Deal | Ended |\n|---|---|---|---|\n` +
       list.map((d) => `| [${md(d.name)}](${link(d)}) | ${md(d.description)} | ${md(d.discount)} | ${endOf(d) ? shortDate(endOf(d)).replace(/ /g, '&nbsp;') : ''} |`).join('\n')).join('\n\n')
   : '';
@@ -79,9 +84,9 @@ const missed = ended.length
 const holiday = season.ends ? season.short : '';
 const visit = inbound(SITE_URL, 'github', '', season.campaign);
 const header = [
-  `<a href="${visit}"><img src="${season.banner || 'assets/banner-general.png'}" alt="${holiday ? `${holiday} ${year(season)} deals` : 'Deals'} on AI and developer tools, by dev.express" width="100%"></a>`,
+  `<a href="${visit}"><img src="${season.banner || 'assets/banner-general.png'}" alt="${holiday ? `${holiday} Dev Deals ${year(season)}` : 'Dev Deals'} on AI and developer tools, by dev.express" width="100%"></a>`,
   '',
-  `# ${holiday ? `${holiday} ` : 'Dev '}Deals by [dev.express](${inbound('https://dev.express/', 'github', '', season.campaign)})`,
+  `# ${holiday ? `${holiday} ` : ''}Dev Deals by [dev.express](${inbound('https://dev.express/', 'github', '', season.campaign)})`,
   '',
   `${holiday ? `${holiday} ${year(season)} deals` : 'Deals'} on AI and developer tools.`,
   'Grab a code, save some money, get back to building.',
