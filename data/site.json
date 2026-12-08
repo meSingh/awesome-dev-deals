@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -681,19 +681,6 @@
    "logo": "https://minilytics.app/apple-touch-icon.png"
   },
   {
-   "id": "molyin",
-   "name": "Molyin",
-   "url": "https://molyin.com/black-friday",
-   "section": "general",
-   "category": "media",
-   "discount": "Up to 60% off annual plans, 20% off credit packs",
-   "code": "",
-   "starts": "2026-12-01",
-   "ends": "2026-12-08",
-   "description": "AI studio for video, image and music generation, with several models under one credit pool",
-   "added": "2026-12-04"
-  },
-  {
    "id": "mopup",
    "name": "Mopup",
    "url": "https://mopup.online/",
@@ -1157,21 +1144,6 @@
    "logo": "https://whizi.io/icon-512.png"
   },
   {
-   "id": "wishbar",
-   "name": "Wishbar",
-   "url": "https://wishbar.app/black-friday",
-   "section": "general",
-   "category": "desktop",
-   "discount": "50% off, pay once, from $19",
-   "code": "",
-   "starts": "2026-11-29",
-   "ends": "2026-12-08",
-   "description": "A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account",
-   "added": "2026-11-29",
-   "image": "https://wishbar.app/og/black-friday.png",
-   "logo": "https://wishbar.app/apple-touch-icon.png"
-  },
-  {
    "id": "wpdeveloper",
    "name": "WPDeveloper",
    "url": "https://wpdeveloper.com/bfcm2026",
@@ -1206,6 +1178,36 @@
   }
  ],
  "ended": [
+  {
+   "id": "molyin",
+   "name": "Molyin",
+   "url": "https://molyin.com/black-friday",
+   "section": "general",
+   "category": "media",
+   "discount": "Up to 60% off annual plans, 20% off credit packs",
+   "code": "",
+   "starts": "2026-12-01",
+   "ends": "2026-12-08",
+   "description": "AI studio for video, image and music generation, with several models under one credit pool",
+   "added": "2026-12-04",
+   "ended": "2026-12-08"
+  },
+  {
+   "id": "wishbar",
+   "name": "Wishbar",
+   "url": "https://wishbar.app/black-friday",
+   "section": "general",
+   "category": "desktop",
+   "discount": "50% off, pay once, from $19",
+   "code": "",
+   "starts": "2026-11-29",
+   "ends": "2026-12-08",
+   "description": "A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account",
+   "added": "2026-11-29",
+   "image": "https://wishbar.app/og/black-friday.png",
+   "logo": "https://wishbar.app/apple-touch-icon.png",
+   "ended": "2026-12-08"
+  },
   {
    "id": "chemicloud",
    "name": "ChemiCloud",

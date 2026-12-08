@@ -9,7 +9,7 @@ Christmas 2026 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 8 Dec 2026
+Last updated 9 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -59,7 +59,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
-  - [AI video, image and voice](#ai-video-image-and-voice-1) (9)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
   - [Developer tools](#developer-tools-1) (9)
   - [Hosting and cloud](#hosting-and-cloud-1) (4)
   - [Email](#email) (7)
@@ -68,7 +68,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [SEO and marketing](#seo-and-marketing-1) (4)
   - [Courses and books](#courses-and-books) (6)
   - [Productivity](#productivity) (4)
-  - [Mac and desktop apps](#mac-and-desktop-apps-1) (11)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (10)
   - [Security](#security) (3)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
@@ -145,7 +145,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI image and video generator with an API for developers | **40% off your first payment** |  | [Get&nbsp;the&nbsp;deal](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [InVideo](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI video generator that creates videos from text prompts using several video models | **Up to 60% off** |  | [Get&nbsp;the&nbsp;deal](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Krea](https://www.krea.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI image and video generation workspace with access to several third-party models | **Up to 75% off** |  | [Get&nbsp;the&nbsp;deal](https://www.krea.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Molyin](https://molyin.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI studio for video, image and music generation, with several models under one credit pool | **Up to 60% off annual plans, 20% off credit packs** | 1&nbsp;Dec&nbsp;to&nbsp;8&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://molyin.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pictory](https://pictory.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI tool that turns scripts and articles into videos, with an API and MCP server | **50% off all plans** |  | [Get&nbsp;the&nbsp;deal](https://pictory.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pika](https://pika.art/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI video generation tool with a web app, API and MCP access | **60% off** |  | [Get&nbsp;the&nbsp;deal](https://pika.art/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Synthesia](https://www.synthesia.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI video platform that creates presenter videos with avatars from a script | **Up to 50% off yearly plans** |  | [Get&nbsp;the&nbsp;deal](https://www.synthesia.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -247,7 +246,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [ScreenSage Pro](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac screen recorder for demos and tutorials, with editing, a teleprompter and 3D motion | **46% off the lifetime license, $79.90 instead of $149** | 26&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://screensage.pro/bf2026?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [TablePlus](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Native database GUI client for relational and NoSQL databases | **35% off** |  | [Get&nbsp;the&nbsp;deal](https://tableplus.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Tangrid](https://tangrid.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac window manager for tiling, snapping and tab grouping, with a window switcher | **25% off** with code `BLACK5D` | 27&nbsp;Nov&nbsp;to&nbsp;11&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://tangrid.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Wishbar](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account | **50% off, pay once, from $19** | 29&nbsp;Nov&nbsp;to&nbsp;8&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Security
 
@@ -269,6 +267,8 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [Molyin](https://molyin.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI studio for video, image and music generation, with several models under one credit pool | Up to 60% off annual plans, 20% off credit packs | 8&nbsp;Dec |
+| [Wishbar](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account | 50% off, pay once, from $19 | 8&nbsp;Dec |
 | [ChemiCloud](https://chemicloud.com/black-friday-web-hosting-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Web hosting, managed WordPress hosting, reseller hosting and cloud VPS | Up to 88% off hosting, from $1.49/mo on 36-month plans | 7&nbsp;Dec |
 | [DeskTime](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Time tracking app for teams that records hours, projects and app usage automatically | 50% off annual plans for teams of 5 or more | 7&nbsp;Dec |
 | [Educative](https://www.educative.io/black-friday-sale?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Interactive text-based courses, skill paths and cloud labs for software engineers, with a focus on system design and interview prep | 69% off annual plans | 7&nbsp;Dec |
