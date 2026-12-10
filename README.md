@@ -54,7 +54,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI video, image and voice](#ai-video-image-and-voice) (2)
   - [Developer tools](#developer-tools) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (2)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (3)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
@@ -109,6 +109,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | **30% off the first payment on any Pro plan** with code `HOLIDAY` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | **Lifetime license at half price, $9.99 instead of $19.99** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Tidy Mac](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac storage app that explains System Data in plain English and moves only safe items, like old iPhone backups and Xcode leftovers, to the Trash | **$9.99 lifetime license instead of $29 (first 20 buyers)** with code `SANTA` | 9&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 

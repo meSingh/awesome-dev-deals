@@ -1101,6 +1101,21 @@
    "logo": "https://www.taskade.com/static_images/taskade-mascot-2026-180.png"
   },
   {
+   "id": "tidy-mac",
+   "name": "Tidy Mac",
+   "url": "https://tidymac.space/pricing/",
+   "section": "christmas",
+   "category": "desktop",
+   "discount": "$9.99 lifetime license instead of $29 (first 20 buyers)",
+   "code": "SANTA",
+   "starts": "2026-12-09",
+   "ends": "2026-12-31",
+   "description": "A Mac storage app that explains System Data in plain English and moves only safe items, like old iPhone backups and Xcode leftovers, to the Trash",
+   "added": "2026-12-10",
+   "image": "https://tidymac.space/og/pricing.png",
+   "logo": "https://tidymac.space/apple-touch-tidy.png"
+  },
+  {
    "id": "turbostarter",
    "name": "TurboStarter",
    "url": "https://www.turbostarter.dev/",
