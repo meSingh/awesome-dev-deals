@@ -9,4 +9,7 @@ ends: 2027-01-02
 description: Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score
 image:
 logo:
-relation: I work on it
+relation: I built it or work on it
+added: 2026-12-11
+submitter: techkar1m
+source: #3

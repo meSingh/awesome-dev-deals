@@ -55,6 +55,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Developer tools](#developer-tools) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
   - [Mac and desktop apps](#mac-and-desktop-apps) (4)
+  - [Security](#security) (1)
 - [New Year deals](#new-year-deals)
   - [Hosting and cloud](#hosting-and-cloud) (2)
 - [Deals all year](#deals-all-year)
@@ -69,7 +70,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (9)
-  - [Security](#security) (3)
+  - [Security](#security-1) (3)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
 
@@ -111,6 +112,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [Headroom for Mac](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac app that finds and safely clears caches, Xcode data, old node\_modules and leftover AI agent worktrees. Free scan, then pay once | **30% off: $13.30 instead of $19, one-time purchase** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | **Lifetime license at half price, $9.99 instead of $19.99** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Tidy Mac](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac storage app that explains System Data in plain English and moves only safe items, like old iPhone backups and Xcode leftovers, to the Trash | **$9.99 lifetime license instead of $29 (first 20 buyers)** with code `SANTA` | 9&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+
+### Security
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Scanify](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score | **50% off Lifetime Pro, $29 to $14.50** with code `HOLIDAY` | 11&nbsp;Dec&nbsp;to&nbsp;2&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 

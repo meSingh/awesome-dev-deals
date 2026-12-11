@@ -896,6 +896,19 @@
    "added": "2026-11-26"
   },
   {
+   "id": "scanify",
+   "name": "Scanify",
+   "url": "https://scanify.to/pricing",
+   "section": "christmas",
+   "category": "security",
+   "discount": "50% off Lifetime Pro, $29 to $14.50",
+   "code": "HOLIDAY",
+   "starts": "2026-12-11",
+   "ends": "2027-01-02",
+   "description": "Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score",
+   "added": "2026-12-11"
+  },
+  {
    "id": "screen-studio",
    "name": "Screen Studio",
    "url": "https://screen.studio/pricing",
