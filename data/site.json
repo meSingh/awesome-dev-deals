@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -1058,20 +1058,6 @@
    "added": "2026-11-28"
   },
   {
-   "id": "tangrid",
-   "name": "Tangrid",
-   "url": "https://tangrid.app/",
-   "section": "general",
-   "category": "desktop",
-   "discount": "25% off",
-   "code": "BLACK5D",
-   "starts": "2026-11-27",
-   "ends": "2026-12-11",
-   "description": "A Mac window manager for tiling, snapping and tab grouping, with a window switcher",
-   "added": "2026-11-27",
-   "image": "https://tangrid.app/home/flow-demo-poster.jpg"
-  },
-  {
    "id": "taskade",
    "name": "Taskade",
    "url": "https://www.taskade.com/pricing",
@@ -1164,6 +1150,21 @@
   }
  ],
  "ended": [
+  {
+   "id": "tangrid",
+   "name": "Tangrid",
+   "url": "https://tangrid.app/",
+   "section": "general",
+   "category": "desktop",
+   "discount": "25% off",
+   "code": "BLACK5D",
+   "starts": "2026-11-27",
+   "ends": "2026-12-11",
+   "description": "A Mac window manager for tiling, snapping and tab grouping, with a window switcher",
+   "added": "2026-11-27",
+   "image": "https://tangrid.app/home/flow-demo-poster.jpg",
+   "ended": "2026-12-11"
+  },
   {
    "id": "abstract-api",
    "name": "Abstract API",
