@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -84,19 +84,6 @@
   }
  ],
  "deals": [
-  {
-   "id": "abstract-api",
-   "name": "Abstract API",
-   "url": "https://www.abstractapi.com/guides/other/black-friday-saas-deals",
-   "section": "general",
-   "category": "dev",
-   "discount": "20% off any plan, monthly or annual",
-   "code": "BLACK20",
-   "starts": "2026-11-17",
-   "ends": "2026-12-10",
-   "description": "Utility APIs for email validation, IP geolocation, phone validation and company enrichment",
-   "added": "2026-11-26"
-  },
   {
    "id": "ai-teleprompter",
    "name": "AI Teleprompter",
@@ -319,21 +306,6 @@
    "added": "2026-12-07",
    "image": "https://wpeventful.com/wp-content/uploads/2026/11/eventful-share-wordpress-christmas-and-new-year-deals.webp",
    "logo": "https://wpeventful.com/wp-content/uploads/2026/07/cropped-eventful-favicon-180x180.png"
-  },
-  {
-   "id": "exploring-java-libraries",
-   "name": "Exploring Java Libraries",
-   "url": "https://leanpub.com/java-libraries-guide-1",
-   "section": "general",
-   "category": "learn",
-   "discount": "50% off both volumes, $10 each",
-   "code": "BLACKFRIDAY50",
-   "starts": "2026-11-26",
-   "ends": "2026-12-10",
-   "description": "A two volume guide to 450+ Java libraries with practical examples and projects",
-   "added": "2026-11-27",
-   "image": "https://d2sofvawe08yqg.cloudfront.net/java-libraries-guide-1/s_hero2x?1795639435&1795639435",
-   "logo": "https://leanpub.com/apple-touch-icon.png"
   },
   {
    "id": "fliki",
@@ -883,20 +855,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "purevoltage",
-   "name": "PureVoltage",
-   "url": "https://purevoltage.com/black-friday-sale/vps/",
-   "section": "general",
-   "category": "hosting",
-   "discount": "16 GB VPS for $75 a year instead of $120",
-   "code": "",
-   "starts": "2026-11-26",
-   "ends": "2026-12-10",
-   "description": "VPS and dedicated server hosting with data centers in New York City and Seattle",
-   "added": "2026-11-27",
-   "logo": "https://purevoltage.com/wp-content/uploads/2025/02/cropped-ico-180x180.png"
-  },
-  {
    "id": "right-suite",
    "name": "Right Suite",
    "url": "https://www.rightsuite.co/",
@@ -1178,6 +1136,51 @@
   }
  ],
  "ended": [
+  {
+   "id": "abstract-api",
+   "name": "Abstract API",
+   "url": "https://www.abstractapi.com/guides/other/black-friday-saas-deals",
+   "section": "general",
+   "category": "dev",
+   "discount": "20% off any plan, monthly or annual",
+   "code": "BLACK20",
+   "starts": "2026-11-17",
+   "ends": "2026-12-10",
+   "description": "Utility APIs for email validation, IP geolocation, phone validation and company enrichment",
+   "added": "2026-11-26",
+   "ended": "2026-12-10"
+  },
+  {
+   "id": "exploring-java-libraries",
+   "name": "Exploring Java Libraries",
+   "url": "https://leanpub.com/java-libraries-guide-1",
+   "section": "general",
+   "category": "learn",
+   "discount": "50% off both volumes, $10 each",
+   "code": "BLACKFRIDAY50",
+   "starts": "2026-11-26",
+   "ends": "2026-12-10",
+   "description": "A two volume guide to 450+ Java libraries with practical examples and projects",
+   "added": "2026-11-27",
+   "image": "https://d2sofvawe08yqg.cloudfront.net/java-libraries-guide-1/s_hero2x?1795639435&1795639435",
+   "logo": "https://leanpub.com/apple-touch-icon.png",
+   "ended": "2026-12-10"
+  },
+  {
+   "id": "purevoltage",
+   "name": "PureVoltage",
+   "url": "https://purevoltage.com/black-friday-sale/vps/",
+   "section": "general",
+   "category": "hosting",
+   "discount": "16 GB VPS for $75 a year instead of $120",
+   "code": "",
+   "starts": "2026-11-26",
+   "ends": "2026-12-10",
+   "description": "VPS and dedicated server hosting with data centers in New York City and Seattle",
+   "added": "2026-11-27",
+   "logo": "https://purevoltage.com/wp-content/uploads/2025/02/cropped-ico-180x180.png",
+   "ended": "2026-12-10"
+  },
   {
    "id": "craft",
    "name": "Craft",

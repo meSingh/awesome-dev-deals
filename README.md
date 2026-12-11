@@ -9,7 +9,7 @@ Christmas 2026 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 10 Dec 2026
+Last updated 11 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -60,13 +60,13 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
-  - [Developer tools](#developer-tools-1) (9)
-  - [Hosting and cloud](#hosting-and-cloud-1) (4)
+  - [Developer tools](#developer-tools-1) (8)
+  - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (7)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (4)
-  - [Courses and books](#courses-and-books) (6)
+  - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (9)
   - [Security](#security) (3)
@@ -154,7 +154,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [Abstract API](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Utility APIs for email validation, IP geolocation, phone validation and company enrichment | **20% off any plan, monthly or annual** with code `BLACK20` | 17&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [APXY](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Local HTTP/HTTPS debugging proxy with a CLI and MCP server so coding agents can check the real requests their code sends. macOS and Linux | **30% off APXY Pro, $99 to $69.30 one-time** with code `APXY2026` |  | [Get&nbsp;the&nbsp;deal](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | **60% off all plans** with code `BLACKFRIDAY2026` | 2&nbsp;Nov&nbsp;to&nbsp;30&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [GitKraken](https://www.gitkraken.com/pricing) | Git GUI client plus GitLens for IDEs and related Git tooling | **60% off Pro** |  | [Get&nbsp;the&nbsp;deal](https://www.gitkraken.com/pricing) |
@@ -171,7 +170,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [Cloudflare for Startups](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Credits for Workers, D1, KV, R2, Queues, Pages and the rest of the developer platform; $10k needs no funding | **$10k in credits, up to $350k for funded startups** |  | [Get&nbsp;the&nbsp;deal](https://www.cloudflare.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [DeployHQ](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Deployment service that builds and ships code from Git repositories to your servers | **50% off for 3 months** |  | [Get&nbsp;the&nbsp;deal](https://www.deployhq.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Hostinger VPS](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | KVM virtual private servers with root access | **Up to 70% off VPS hosting** | 19&nbsp;Oct&nbsp;to&nbsp;14&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.hostinger.com/black-friday-vps-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | VPS and dedicated server hosting with data centers in New York City and Seattle | **16 GB VPS for $75 a year instead of $120** | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Email
 
@@ -219,7 +217,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [Ardan Labs](https://www.ardanlabs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Training in Go, Rust, Kubernetes and AI systems engineering, self-paced and live | **Self-paced bundles 40% off, live workshops 25% off** |  | [Get&nbsp;the&nbsp;deal](https://www.ardanlabs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Dataquest](https://www.dataquest.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Online courses in Python, SQL and data science where you learn by writing code in the browser | **57% off the Lifetime Premium plan** |  | [Get&nbsp;the&nbsp;deal](https://www.dataquest.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Exploring Java Libraries](https://leanpub.com/java-libraries-guide-1?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A two volume guide to 450+ Java libraries with practical examples and projects | **50% off both volumes, $10 each** with code `BLACKFRIDAY50` | 26&nbsp;Nov&nbsp;to&nbsp;10&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://leanpub.com/java-libraries-guide-1?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Pluralsight](https://www.pluralsight.com/get-started?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Video course library covering software development, cloud, security and AI | **60% off new individual plans, 30% off new Team plans** |  | [Get&nbsp;the&nbsp;deal](https://www.pluralsight.com/get-started?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Securing Laravel](https://securinglaravel.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Subscription newsletter with monthly in-depth Laravel security articles | **25% off a new Premium subscription** |  | [Get&nbsp;the&nbsp;deal](https://securinglaravel.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Zero To Mastery](https://zerotomastery.io/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Online academy with courses and career paths in programming, AI, cloud and DevOps | **66% off annual membership** with code `BFCM26` |  | [Get&nbsp;the&nbsp;deal](https://zerotomastery.io/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -267,6 +264,9 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [Abstract API](https://www.abstractapi.com/guides/other/black-friday-saas-deals?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Utility APIs for email validation, IP geolocation, phone validation and company enrichment | 20% off any plan, monthly or annual | 10&nbsp;Dec |
+| [Exploring Java Libraries](https://leanpub.com/java-libraries-guide-1?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A two volume guide to 450+ Java libraries with practical examples and projects | 50% off both volumes, $10 each | 10&nbsp;Dec |
+| [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | VPS and dedicated server hosting with data centers in New York City and Seattle | 16 GB VPS for $75 a year instead of $120 | 10&nbsp;Dec |
 | [Craft](https://www.craft.do/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Native app for notes, docs and tasks on Mac, iPhone and iPad, with whiteboards, publish to web, AI tool connections and BYOK | 40% off yearly Plus and Family, kept at every renewal | 9&nbsp;Dec |
 | [Molyin](https://molyin.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI studio for video, image and music generation, with several models under one credit pool | Up to 60% off annual plans, 20% off credit packs | 8&nbsp;Dec |
 | [Wishbar](https://wishbar.app/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac menu bar app that builds small working widgets from a plain description, using your own ChatGPT or Claude account | 50% off, pay once, from $19 | 8&nbsp;Dec |
