@@ -169,6 +169,21 @@
    "added": "2026-12-07"
   },
   {
+   "id": "babapic",
+   "name": "BabaPic",
+   "url": "https://www.babapic.cc/",
+   "section": "christmas",
+   "category": "desktop",
+   "discount": "50% off Pro (about $9.50, was $19)",
+   "code": "BABAPIC2026",
+   "starts": "2026-12-12",
+   "ends": "2026-12-31",
+   "description": "BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally",
+   "added": "2026-12-12",
+   "image": "https://www.babapic.cc/assets/og-image.jpg",
+   "logo": "https://www.babapic.cc/assets/logo.png"
+  },
+  {
    "id": "base44",
    "name": "Base44",
    "url": "https://base44.com/pricing",
