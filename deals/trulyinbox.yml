@@ -1,0 +1,12 @@
+name: TrulyInbox
+url: https://www.trulyinbox.com/pricing/
+section: christmas
+category: Email
+discount: 33% off annual plans
+code:
+starts: 2026-12-15
+ends: 2027-01-10
+description: Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox.
+image:
+logo:
+relation: I built it
