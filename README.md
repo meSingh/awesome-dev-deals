@@ -55,7 +55,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Developer tools](#developer-tools) (2)
   - [Email](#email) (1)
   - [SEO and marketing](#seo-and-marketing) (1)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (6)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (7)
   - [Security](#security) (2)
 - [New Year deals](#new-year-deals)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (1)
@@ -123,6 +123,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [BabaPic](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally | **50% off Pro (about $9.50, was $19)** with code `BABAPIC2026` | 12&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
+| [Clean House](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac storage cleaner that explains files, tracks 24-hour growth, and identifies Xcode, Gradle and local AI model data before cleanup | **30% off: $9.99 to $6.99 once for 2 Macs** | 22&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Clearpane](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac app that explains hundreds of macOS processes and says whether each is safe to quit, with a menu bar status icon | **53% off: $19 to $9 one-time for 2 Macs, no code** | 9&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | **30% off the first payment on any Pro plan** with code `HOLIDAY` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
 | [Headroom for Mac](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac app that finds and safely clears caches, Xcode data, old node\_modules and leftover AI agent worktrees. Free scan, then pay once | **30% off: $13.30 instead of $19, one-time purchase** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
