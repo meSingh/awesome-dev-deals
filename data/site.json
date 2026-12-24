@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "season": {
   "id": "christmas",
   "title": "Christmas deals",
@@ -1229,21 +1229,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "whizi",
-   "name": "Whizi",
-   "url": "https://whizi.io/pricing/",
-   "section": "general",
-   "category": "ai",
-   "discount": "30% off the first year of yearly plans",
-   "code": "",
-   "starts": "2026-11-24",
-   "ends": "2026-12-24",
-   "description": "One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android",
-   "added": "2026-11-27",
-   "image": "https://whizi.io/og/pricing.png",
-   "logo": "https://whizi.io/icon-512.png"
-  },
-  {
    "id": "wpdeveloper",
    "name": "WPDeveloper",
    "url": "https://wpdeveloper.com/bfcm2026",
@@ -1278,6 +1263,22 @@
   }
  ],
  "ended": [
+  {
+   "id": "whizi",
+   "name": "Whizi",
+   "url": "https://whizi.io/pricing/",
+   "section": "general",
+   "category": "ai",
+   "discount": "30% off the first year of yearly plans",
+   "code": "",
+   "starts": "2026-11-24",
+   "ends": "2026-12-24",
+   "description": "One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android",
+   "added": "2026-11-27",
+   "image": "https://whizi.io/og/pricing.png",
+   "logo": "https://whizi.io/icon-512.png",
+   "ended": "2026-12-24"
+  },
   {
    "id": "ofox-deepseek-api-weekend-pass",
    "name": "Ofox DeepSeek API Weekend Pass",
