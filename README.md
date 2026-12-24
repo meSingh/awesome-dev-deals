@@ -58,12 +58,13 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Mac and desktop apps](#mac-and-desktop-apps) (6)
   - [Security](#security) (2)
 - [New Year deals](#new-year-deals)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (2)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (6)
-  - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
+  - [AI video, image and voice](#ai-video-image-and-voice-2) (8)
   - [Developer tools](#developer-tools-1) (7)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email-1) (6)
@@ -138,6 +139,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 
 ## New Year deals
+
+### AI video, image and voice
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Browser tool that generates images from text and edits photos, with several image models on one credit balance | **Up to 55% off Pro and Max yearly plans** | 2&nbsp;Dec&nbsp;to&nbsp;2&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Hosting and cloud
 
