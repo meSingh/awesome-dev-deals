@@ -816,6 +816,21 @@
    "logo": "https://unclutterapp.com/images/bundle/ouym2026/favicon@2x.png"
   },
   {
+   "id": "oneshot",
+   "name": "OneShot",
+   "url": "https://hioneshot.app/en",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "50% off Pro Lifetime",
+   "code": "",
+   "starts": "2026-12-22",
+   "ends": "2027-01-04",
+   "description": "A native Mac app for screenshots, screen recording, photo and video editing, and media management, with AI assistant integration via MCP",
+   "added": "2026-12-25",
+   "image": "https://hioneshot.app/_astro/en.DtvnRRCo.jpg",
+   "logo": "https://hioneshot.app/apple-touch-icon.png"
+  },
+  {
    "id": "orwellix",
    "name": "Orwellix",
    "url": "https://orwellix.com/lifetime-deal",
