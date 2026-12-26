@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- header:start -->
-<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-christmas-light.png"><img src="assets/banner-christmas.png" alt="Christmas Dev Deals 2026 on AI and developer tools, by dev.express" width="100%"></picture></a>
+<a href="https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=new-year-2027"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-new-year-light.png"><img src="assets/banner-new-year.png" alt="New Year Dev Deals 2027 on AI and developer tools, by dev.express" width="100%"></picture></a>
 
-# Christmas Dev Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=christmas-2026)
+# New Year Dev Deals by [dev.express](https://dev.express/?utm_source=github&utm_medium=referral&utm_campaign=new-year-2027)
 
-Christmas 2026 deals on AI and developer tools.
+New Year 2027 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 25 Dec 2026
+Last updated 26 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -49,94 +49,28 @@ If the list helps you, a star and a share help other developers find it. Your li
 ## Sections
 
 <!-- toc:start -->
-- [Christmas deals](#christmas-deals)
-  - [AI tools](#ai-tools) (1)
-  - [AI video, image and voice](#ai-video-image-and-voice) (5)
-  - [Developer tools](#developer-tools) (2)
-  - [Email](#email) (1)
-  - [SEO and marketing](#seo-and-marketing) (1)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (7)
-  - [Security](#security) (2)
 - [New Year deals](#new-year-deals)
-  - [AI video, image and voice](#ai-video-image-and-voice-1) (1)
+  - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [Productivity](#productivity) (3)
-  - [Mac and desktop apps](#mac-and-desktop-apps-1) (3)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (3)
 - [Deals all year](#deals-all-year)
-  - [AI tools](#ai-tools-1) (5)
-  - [AI video, image and voice](#ai-video-image-and-voice-2) (8)
-  - [Developer tools](#developer-tools-1) (7)
+  - [AI tools](#ai-tools) (5)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
+  - [Developer tools](#developer-tools) (7)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
-  - [Email](#email-1) (6)
+  - [Email](#email) (6)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
-  - [SEO and marketing](#seo-and-marketing-1) (3)
+  - [SEO and marketing](#seo-and-marketing) (3)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity-1) (4)
-  - [Mac and desktop apps](#mac-and-desktop-apps-2) (6)
-  - [Security](#security-1) (2)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (6)
+  - [Security](#security) (2)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
 
 <!-- deals:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-christmas-light.png" alt="" width="100%"></picture>
-
-## Christmas deals
-
-### AI tools
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [Fluent](https://fluentmac.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac assistant that brings AI models into any app or browser tab, using your own API keys or an AI plan you already pay for | **25% off** with code `SANTA` | 7&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://fluentmac.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### AI video, image and voice
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [3DRoomDesign.ai](https://3droomdesign.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI | **20% off first month + 10% off first credit pack (excl. Lite)** | 15&nbsp;Dec&nbsp;to&nbsp;27&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://3droomdesign.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [AI Teleprompter](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Teleprompter app that scrolls your script as you speak, with a floating prompter over other apps and mirror mode | **50% off Pro, first year of annual or lifetime** | 20&nbsp;Nov&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Image3D](https://image3d.io/christmas-deal/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turns images and text into 3D models with STL, 3MF, GLB, OBJ and PLY export; pack credits never expire | **60% off the Christmas pack: 8,000 credits for $79** |  | [Get&nbsp;the&nbsp;deal](https://image3d.io/christmas-deal/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [SpriteAI.io](https://spriteai.io/christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | AI tool for 2D game sprites with a $19 Holiday Pack (800 non-expiring credits, one per workspace) through Jan 6, 2027 23:59 UTC | **15% off first year on Starter/Pro/Studio annual plans** | 22&nbsp;Dec&nbsp;to&nbsp;6&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://spriteai.io/christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [TriTake](https://apps.apple.com/us/app/id6837666594?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Record one take in 9:16, 16:9 and 1:1 from a single lens, with a floating teleprompter. Redeem the code in the app: open the paywall and tap Redeem Code | **Lifetime $39.99 to $2.99 with code** with code `TRITAKEPROLIFETIME` | 15&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apps.apple.com/us/app/id6837666594?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### Developer tools
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | **30% off the first year of the Yearly plan** with code `HOLIDAY30` | 15&nbsp;Dec&nbsp;to&nbsp;5&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | **Up to 70% off yearly and lifetime plans** | 16&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### Email
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [TrulyInbox](https://www.trulyinbox.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox | **33% off annual plans** | 15&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://www.trulyinbox.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### SEO and marketing
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [Right Suite](https://www.rightsuite.co/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Tests your price, landing page copy, audience and ads on simulated buyers so founders can see what to change before a launch | **Up to 48% off credit packs** | 7&nbsp;Dec&nbsp;to&nbsp;25&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.rightsuite.co/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### Mac and desktop apps
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [BabaPic](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally | **50% off Pro (about $9.50, was $19)** with code `BABAPIC2026` | 12&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Clean House](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac storage cleaner that explains files, tracks 24-hour growth, and identifies Xcode, Gradle and local AI model data before cleanup | **30% off: $9.99 to $6.99 once for 2 Macs** | 22&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Clearpane](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac app that explains hundreds of macOS processes and says whether each is safe to quit, with a menu bar status icon | **53% off: $19 to $9 one-time for 2 Macs, no code** | 9&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | **30% off the first payment on any Pro plan** with code `HOLIDAY` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Headroom for Mac](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac app that finds and safely clears caches, Xcode data, old node\_modules and leftover AI agent worktrees. Free scan, then pay once | **30% off: $13.30 instead of $19, one-time purchase** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | **Lifetime license at half price, $9.99 instead of $19.99** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Tidy Mac](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac storage app that explains System Data in plain English and moves only safe items, like old iPhone backups and Xcode leftovers, to the Trash | **$9.99 lifetime license instead of $29 (first 20 buyers)** with code `SANTA` | 9&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
-### Security
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [AppSec.training](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Application security, DevSecOps and secure SDLC training on the web | **50% off all courses** with code `XMAS50` | 19&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-| [Scanify](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score | **50% off Lifetime Pro, $29 to $14.50** with code `HOLIDAY` | 11&nbsp;Dec&nbsp;to&nbsp;2&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) |
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 
 ## New Year deals
@@ -299,6 +233,30 @@ If the list helps you, a star and a share help other developers find it. Your li
 ## Deals you missed
 
 These offers have ended.
+
+### Christmas deals 2026
+
+| Product | What it is | Deal | Ended |
+|---|---|---|---|
+| [3DRoomDesign.ai](https://3droomdesign.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI | 20% off first month + 10% off first credit pack (excl. Lite) | 25&nbsp;Dec |
+| [AI Teleprompter](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Teleprompter app that scrolls your script as you speak, with a floating prompter over other apps and mirror mode | 50% off Pro, first year of annual or lifetime | 25&nbsp;Dec |
+| [AppSec.training](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Application security, DevSecOps and secure SDLC training on the web | 50% off all courses | 25&nbsp;Dec |
+| [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | 30% off the first year of the Yearly plan | 25&nbsp;Dec |
+| [BabaPic](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally | 50% off Pro (about $9.50, was $19) | 25&nbsp;Dec |
+| [Clean House](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac storage cleaner that explains files, tracks 24-hour growth, and identifies Xcode, Gradle and local AI model data before cleanup | 30% off: $9.99 to $6.99 once for 2 Macs | 25&nbsp;Dec |
+| [Clearpane](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac app that explains hundreds of macOS processes and says whether each is safe to quit, with a menu bar status icon | 53% off: $19 to $9 one-time for 2 Macs, no code | 25&nbsp;Dec |
+| [Eventful Pro](https://wpeventful.com/wordpress-christmas-and-new-year-deals/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | WordPress plugin that shows The Events Calendar in carousels, grids, lists, tables and timelines; every ThemeAtelier plugin is on sale | Up to 70% off yearly and lifetime plans | 25&nbsp;Dec |
+| [Fluent](https://fluentmac.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac assistant that brings AI models into any app or browser tab, using your own API keys or an AI plan you already pay for | 25% off | 25&nbsp;Dec |
+| [Halopen](https://halopen.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac dictation app that types what you say at your cursor in any app, including editors and terminals | 30% off the first payment on any Pro plan | 25&nbsp;Dec |
+| [Headroom for Mac](https://headroomapp.shop/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac app that finds and safely clears caches, Xcode data, old node\_modules and leftover AI agent worktrees. Free scan, then pay once | 30% off: $13.30 instead of $19, one-time purchase | 25&nbsp;Dec |
+| [Image3D](https://image3d.io/christmas-deal/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turns images and text into 3D models with STL, 3MF, GLB, OBJ and PLY export; pack credits never expire | 60% off the Christmas pack: 8,000 credits for $79 | 25&nbsp;Dec |
+| [Mopup](https://mopup.online/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac cleanup app that finds build caches, old node\_modules, merged git worktrees and Docker data and explains each item before removing it | Lifetime license at half price, $9.99 instead of $19.99 | 25&nbsp;Dec |
+| [Right Suite](https://www.rightsuite.co/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Tests your price, landing page copy, audience and ads on simulated buyers so founders can see what to change before a launch | Up to 48% off credit packs | 25&nbsp;Dec |
+| [Scanify](https://scanify.to/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Checks a link, file, QR code or IP address against 170+ antivirus engines and gives a 0-100 risk score | 50% off Lifetime Pro, $29 to $14.50 | 25&nbsp;Dec |
+| [SpriteAI.io](https://spriteai.io/christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | AI tool for 2D game sprites with a $19 Holiday Pack (800 non-expiring credits, one per workspace) through Jan 6, 2027 23:59 UTC | 15% off first year on Starter/Pro/Studio annual plans | 25&nbsp;Dec |
+| [Tidy Mac](https://tidymac.space/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac storage app that explains System Data in plain English and moves only safe items, like old iPhone backups and Xcode leftovers, to the Trash | $9.99 lifetime license instead of $29 (first 20 buyers) | 25&nbsp;Dec |
+| [TriTake](https://apps.apple.com/us/app/id6837666594?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Record one take in 9:16, 16:9 and 1:1 from a single lens, with a floating teleprompter. Redeem the code in the app: open the paywall and tap Redeem Code | Lifetime $39.99 to $2.99 with code | 25&nbsp;Dec |
+| [TrulyInbox](https://www.trulyinbox.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Email warmup tool that automates warmup sequences, builds sender reputation and helps your emails land in the primary inbox | 33% off annual plans | 25&nbsp;Dec |
 
 ### Deals all year
 
