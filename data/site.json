@@ -249,6 +249,21 @@
    "image": "https://www.cloudflare.com/preview.png"
   },
   {
+   "id": "conquerstyles",
+   "name": "ConquerStyles",
+   "url": "https://conquerstyles.com/pricing/",
+   "section": "new-year",
+   "category": "design",
+   "discount": "40% off every plan, first payment or lifetime",
+   "code": "NEWYEAR40",
+   "starts": "2027-01-01",
+   "ends": "2027-01-14",
+   "description": "UI components, website templates and design systems that keep one consistent style across everything your AI makes, with analytics, forms and uptime",
+   "added": "2026-12-31",
+   "image": "https://conquerstyles.com/brand/social.png",
+   "logo": "https://conquerstyles.com/brand/icon-512.png"
+  },
+  {
    "id": "crisp-video",
    "name": "Crisp Video",
    "url": "https://crispvideo.app/pricing/",

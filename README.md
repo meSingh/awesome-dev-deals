@@ -54,6 +54,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Developer tools](#developer-tools) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
+  - [Design and UI](#design-and-ui) (1)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps) (9)
@@ -64,7 +65,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Developer tools](#developer-tools-1) (6)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (6)
-  - [Design and UI](#design-and-ui) (5)
+  - [Design and UI](#design-and-ui-1) (5)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
@@ -103,6 +104,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+### Design and UI
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [ConquerStyles](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | UI components, website templates and design systems that keep one consistent style across everything your AI makes, with analytics, forms and uptime | **40% off every plan, first payment or lifetime** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### SEO and marketing
 
