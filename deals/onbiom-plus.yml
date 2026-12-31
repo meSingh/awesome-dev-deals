@@ -1,13 +1,13 @@
 name: Onbiom Plus
-url: https://gist.github.com/vlobachev/ab42e27b9510da0b558e997b8e130325
+url: https://onbiom.com/offers/studio100
 section: new-year
 category: SEO and marketing
-discount: First month US$0 for 20 new customers, then US$19/mo + tax
+discount: First month US$0 for 20 new customers, then US$19/mo
 code: STUDIO100
 starts: 2026-12-30
 ends: 2027-01-12
-description: Onbiom checks websites and exports client proposals as PDFs (card required, auto-renews monthly, cancel in your account before renewal)
-image: https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png
+description: Checks public websites and exports client proposal PDFs. Card required, auto-renews monthly, EU VAT included. Cancel before renewal.
+image: https://onbiom.com/og-image.png
 logo:
 relation: I built it or work on it
 added: 2026-12-30
