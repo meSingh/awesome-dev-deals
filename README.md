@@ -9,7 +9,7 @@ New Year 2027 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 31 Dec 2026
+Last updated 1 Jan 2027
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -53,21 +53,20 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Developer tools](#developer-tools) (1)
-  - [Hosting and cloud](#hosting-and-cloud) (2)
   - [Design and UI](#design-and-ui) (1)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps) (9)
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
-  - [AI tools](#ai-tools-1) (5)
+  - [AI tools](#ai-tools-1) (4)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (9)
   - [Developer tools](#developer-tools-1) (6)
-  - [Hosting and cloud](#hosting-and-cloud-1) (3)
-  - [Email](#email) (6)
+  - [Hosting and cloud](#hosting-and-cloud) (3)
+  - [Email](#email) (4)
   - [Design and UI](#design-and-ui-1) (5)
   - [Starter kits](#starter-kits) (4)
-  - [SEO and marketing](#seo-and-marketing-1) (3)
+  - [SEO and marketing](#seo-and-marketing-1) (2)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity-1) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (7)
@@ -98,18 +97,11 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [UnrealShop Lifetime](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A library of Unreal Engine assets with a Windows client and 100 model credits every month for one $79 payment | **$79 now, $70 below the announced $149 price** | 26&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
-### Hosting and cloud
-
-| Product | What it is | Deal | Dates | Link |
-|---|---|---|---|---|
-| [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
-| [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
-
 ### Design and UI
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [ConquerStyles](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | UI components, website templates and design systems that keep one consistent style across everything your AI makes, with analytics, forms and uptime | **40% off every plan, first payment or lifetime** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [ConquerStyles](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | UI components, website templates and design systems that keep one consistent style across everything your AI makes, with analytics, forms and uptime | **40% off every plan, first payment or lifetime** with code `NEWYEAR40` | 1&nbsp;Jan&nbsp;to&nbsp;14&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://conquerstyles.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### SEO and marketing
 
@@ -131,15 +123,15 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [Atelier](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A Mac studio your AI coding sessions work in, with every app's tasks, releases, feedback and memory | **40% off, $11.99 instead of $19.99** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Atelier](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A Mac studio your AI coding sessions work in, with every app's tasks, releases, feedback and memory | **40% off, $11.99 instead of $19.99** with code `NEWYEAR40` | 1&nbsp;Jan&nbsp;to&nbsp;7&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Glowbridge](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Remote desktop for your own Macs and PCs. Free on the same network; Premium reaches them from anywhere | **15% off the first year of Premium, $21.24 instead of $24.99** with code `NEWYEAR2027` | 28&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Linger](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Local-first native Mac app for collecting design references, color palettes, visual recall, and spatial moodboards with zero desktop telemetry | **20% off Lifetime ($63) & Personal ($31), no code needed** | 16&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [MacCleaner Pro](https://nektony.com/mac-cleaner-pro/buy?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A bundle of six Mac utilities that removes junk files and duplicates, uninstalls apps with their leftovers and shows what takes up disk space | **25% off the yearly plan for 1 Mac ($29.95)** | 23&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://nektony.com/mac-cleaner-pro/buy?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [MDash](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Turn Markdown into clean, print-ready PDFs, with no LaTeX and no setup | **50% off the one-time unlock, no code needed** | 21&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [OneShot](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A native Mac app for screenshots, screen recording, photo and video editing, and media management, with AI assistant integration via MCP | **50% off Pro Lifetime** | 22&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
-| [Scry](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable | **40% off, $14.40 instead of $24** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Scry](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable | **40% off, $14.40 instead of $24** with code `NEWYEAR40` | 1&nbsp;Jan&nbsp;to&nbsp;7&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Slashtype](https://slashtype.co/deal/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A text expander for Mac and Windows: a short keyword typed in any app becomes the full command, code block or reply | **51% off for life ($19 once instead of $39)** with code `NEWYEAR27` | 29&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://slashtype.co/deal/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
-| [Vigil](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Keeps a MacBook awake with the lid closed while a coding agent, build or export runs, then lets it sleep | **40% off, $5.99 instead of $9.99** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Vigil](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Keeps a MacBook awake with the lid closed while a coding agent, build or export runs, then lets it sleep | **40% off, $5.99 instead of $9.99** with code `NEWYEAR40` | 1&nbsp;Jan&nbsp;to&nbsp;7&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Other
 
@@ -159,7 +151,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [Base44](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI app builder that generates full web apps with backend and hosting from prompts | **30% off** with code `BASE30` |  | [Get&nbsp;the&nbsp;deal](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Orwellix](https://orwellix.com/lifetime-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI writing editor with an agent that edits your document in place, plus grammar, readability and plagiarism checks | **Lifetime for $249 once; Premium is $468 a year** |  | [Get&nbsp;the&nbsp;deal](https://orwellix.com/lifetime-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [ProWritingAid](https://prowritingaid.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Grammar checker and AI writing editor for long-form text and manuscripts | **50% off Premium and Premium Pro** |  | [Get&nbsp;the&nbsp;deal](https://prowritingaid.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Taskade](https://www.taskade.com/pricing/lifetime?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace | **Lifetime from $99 once, or 30% off first year with CYBER** with code `CYBER` | 3&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://www.taskade.com/pricing/lifetime?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### AI video, image and voice
 
@@ -199,10 +190,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [beehiiv](https://www.beehiiv.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A newsletter platform for writing, sending and growing a newsletter, with a website, paid subscriptions and an ad network | **20% off any annual plan** with code `BFCM2026` |  | [Get&nbsp;the&nbsp;deal](https://www.beehiiv.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Broadcast](https://sendbroadcast.net/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Self-hosted software for newsletters, automated sequences and transactional email that you install on your own server for a one-time fee | **$100 off the Regular License** with code `DEC26OFF` | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://sendbroadcast.net/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MailBluster](https://mailbluster.com/offer?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing app that sends newsletters and campaigns through your own Amazon SES or SMTP account | **90% off yearly Pro and Executive plans** with code `MBBFCM26` |  | [Get&nbsp;the&nbsp;deal](https://mailbluster.com/offer?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MailSketch](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email builder with 1,200+ templates, a brand kit and pre-send checks; exports HTML for Mailchimp, Klaviyo, Brevo and others | **Lifetime plans from $99 one-time** |  | [Get&nbsp;the&nbsp;deal](https://mailsketch.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Transactional email API for developers with a free tier and EU hosting | **40% off the first 12 monthly payments** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Sender](https://www.sender.net/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An email and SMS marketing service with a drag and drop editor, automations, signup forms and a free plan for small lists | **Up to 60% off 24-month plans, 30% off annual** |  | [Get&nbsp;the&nbsp;deal](https://www.sender.net/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Design and UI
@@ -229,7 +218,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [Minilytics](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Open source web analytics that ties revenue from Stripe, Polar, Dodo and Razorpay to the post or source that brought each customer | **Lifetime for $49 once, then $100** |  | [Get&nbsp;the&nbsp;deal](https://minilytics.app/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [Pirsch Analytics](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Cookie-free web analytics service with an API, hosted in the EU | **20% off the first monthly or annual payment** with code `BLACKFRIDAY26` | Until&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Powers4GA](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Google Analytics dashboard that shows which sources bring in sales, with Stripe and Dodo Payments revenue and unlimited sites | **Lifetime for $39 once at launch price, then $49** |  | [Get&nbsp;the&nbsp;deal](https://powers4ga.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 
 ### Courses and books
@@ -278,6 +266,13 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 These offers have ended.
 
+### New Year deals 2027
+
+| Product | What it is | Deal | Ended |
+|---|---|---|---|
+| [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | Up to 50% off the first term of Oracle APEX hosting | 31&nbsp;Dec |
+| [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | Up to 40% off VPS, VDS and hosting | 31&nbsp;Dec |
+
 ### Christmas deals 2026
 
 | Product | What it is | Deal | Ended |
@@ -306,6 +301,10 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [Broadcast](https://sendbroadcast.net/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Self-hosted software for newsletters, automated sequences and transactional email that you install on your own server for a one-time fee | $100 off the Regular License | 31&nbsp;Dec |
+| [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Transactional email API for developers with a free tier and EU hosting | 40% off the first 12 monthly payments | 31&nbsp;Dec |
+| [Pirsch Analytics](https://pirsch.io/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Cookie-free web analytics service with an API, hosted in the EU | 20% off the first monthly or annual payment | 31&nbsp;Dec |
+| [Taskade](https://www.taskade.com/pricing/lifetime?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace | Lifetime from $99 once, or 30% off first year with CYBER | 31&nbsp;Dec |
 | [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | 60% off all plans | 30&nbsp;Dec |
 | [Whizi](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android | 30% off the first year of yearly plans | 24&nbsp;Dec |
 | [Ofox DeepSeek API Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates | 50% off DeepSeek official weekend rates | 20&nbsp;Dec |
