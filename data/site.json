@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "season": {
   "id": "new-year",
   "title": "New Year deals",
@@ -1105,20 +1105,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "unrealshop-lifetime",
-   "name": "UnrealShop Lifetime",
-   "url": "https://unreal.shop/newyear",
-   "section": "new-year",
-   "category": "dev",
-   "discount": "$79 now, $70 below the announced $149 price",
-   "code": "",
-   "starts": "2026-12-26",
-   "ends": "2027-01-01",
-   "description": "A library of Unreal Engine assets with a Windows client and 100 model credits every month for one $79 payment",
-   "added": "2026-12-26",
-   "image": "https://unreal.shop/assets/winter27/r213/winter.webp"
-  },
-  {
    "id": "vigil-mac",
    "name": "Vigil",
    "url": "https://appsbymo.app/vigil/",
@@ -1178,6 +1164,21 @@
   }
  ],
  "ended": [
+  {
+   "id": "unrealshop-lifetime",
+   "name": "UnrealShop Lifetime",
+   "url": "https://unreal.shop/newyear",
+   "section": "new-year",
+   "category": "dev",
+   "discount": "$79 now, $70 below the announced $149 price",
+   "code": "",
+   "starts": "2026-12-26",
+   "ends": "2027-01-01",
+   "description": "A library of Unreal Engine assets with a Windows client and 100 model credits every month for one $79 payment",
+   "added": "2026-12-26",
+   "image": "https://unreal.shop/assets/winter27/r213/winter.webp",
+   "ended": "2027-01-01"
+  },
   {
    "id": "apex-hostmate",
    "name": "APEX HostMate",
