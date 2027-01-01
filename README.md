@@ -64,7 +64,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Developer tools](#developer-tools-1) (6)
   - [Hosting and cloud](#hosting-and-cloud) (3)
   - [Email](#email) (4)
-  - [Design and UI](#design-and-ui-1) (5)
+  - [Design and UI](#design-and-ui-1) (6)
   - [Starter kits](#starter-kits) (4)
   - [SEO and marketing](#seo-and-marketing-1) (2)
   - [Courses and books](#courses-and-books) (5)
@@ -201,6 +201,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [LottieFiles](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Platform for creating, editing and shipping Lottie animations for web and apps | **50% off the Individual plan, billed annually** |  | [Get&nbsp;the&nbsp;deal](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [MingCute](https://www.mingcute.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An open source icon library with a Pro set, a Figma UI kit and packages for React, Vue, Svelte and plain SVG | **30% off all MingCute products** with code `BF2026` |  | [Get&nbsp;the&nbsp;deal](https://www.mingcute.com/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Motionmart](https://motionmart.store/pricing?promo=DEV50&utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion | **50% off the first month of All-access** with code `DEV50` | 1&nbsp;Jan&nbsp;to&nbsp;28&nbsp;Feb | [Get&nbsp;the&nbsp;deal](https://motionmart.store/pricing?promo=DEV50&utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Shadcnblocks](https://www.shadcnblocks.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Library of shadcn/ui blocks, components, templates and an admin kit | **40% off everything** |  | [Get&nbsp;the&nbsp;deal](https://www.shadcnblocks.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [ShadcnSpace](https://shadcnspace.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | shadcn/ui components, blocks and templates | **40% off** with code `BFCM` |  | [Get&nbsp;the&nbsp;deal](https://shadcnspace.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [TailGrids](https://tailgrids.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Library of Tailwind CSS and React UI components, blocks and templates, with a free open source tier and paid lifetime licences | **50% off All-Access plans** with code `BLFCM2026` |  | [Get&nbsp;the&nbsp;deal](https://tailgrids.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |

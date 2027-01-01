@@ -646,6 +646,21 @@
    "logo": "https://minilytics.app/apple-touch-icon.png"
   },
   {
+   "id": "motionmart",
+   "name": "Motionmart",
+   "url": "https://motionmart.store/pricing?promo=DEV50",
+   "section": "general",
+   "category": "design",
+   "discount": "50% off the first month of All-access",
+   "code": "DEV50",
+   "starts": "2027-01-01",
+   "ends": "2027-02-28",
+   "description": "Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion",
+   "added": "2027-01-01",
+   "image": "https://motionmart.store/og-image.png",
+   "logo": "https://motionmart.store/icon-512.png"
+  },
+  {
    "id": "offseq-breach",
    "name": "OffSeq Breach",
    "url": "https://breach.offseq.com/",
