@@ -6,7 +6,10 @@ discount: 50% off the one-time license
 code:
 starts: 2027-01-01
 ends: 2027-01-16
-description: Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically.
-image:
-logo:
-relation: I built it
+description: Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically
+image: https://lidnight.app/assets/og-en.jpg
+logo: https://lidnight.app/assets/apple-touch-icon.png
+relation: I built it or work on it
+added: 2027-01-01
+submitter: whereisdw
+source: #47

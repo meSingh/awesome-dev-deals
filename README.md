@@ -52,7 +52,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [New Year deals](#new-year-deals)
   - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
-  - [Developer tools](#developer-tools) (1)
+  - [Developer tools](#developer-tools) (2)
   - [Design and UI](#design-and-ui) (1)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
@@ -95,6 +95,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [Lidnight](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically | **50% off the one-time license** | 1&nbsp;Jan&nbsp;to&nbsp;16&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [UnrealShop Lifetime](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A library of Unreal Engine assets with a Windows client and 100 model credits every month for one $79 payment | **$79 now, $70 below the announced $149 price** | 26&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Design and UI

@@ -473,6 +473,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "lidnight",
+   "name": "Lidnight",
+   "url": "https://lidnight.app/en/buy/",
+   "section": "new-year",
+   "category": "dev",
+   "discount": "50% off the one-time license",
+   "code": "",
+   "starts": "2027-01-01",
+   "ends": "2027-01-16",
+   "description": "Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically",
+   "added": "2027-01-01",
+   "image": "https://lidnight.app/assets/og-en.jpg",
+   "logo": "https://lidnight.app/assets/apple-touch-icon.png"
+  },
+  {
    "id": "linger",
    "name": "Linger",
    "url": "https://withlinger.com/new-year/",
