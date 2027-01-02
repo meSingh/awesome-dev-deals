@@ -109,6 +109,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "aso-atlas",
+   "name": "ASO Atlas",
+   "url": "https://asoatlas.com/",
+   "section": "new-year",
+   "category": "dev",
+   "discount": "30% off the first year of the Yearly plan",
+   "code": "HOLIDAY30",
+   "starts": "2026-12-15",
+   "ends": "2027-01-05",
+   "description": "App Store keyword research and rank tracking for iOS, Mac and Google Play apps",
+   "added": "2026-12-14",
+   "image": "https://asoatlas.com/og-image.png?v=1",
+   "logo": "https://asoatlas.com/apple-touch-icon.png"
+  },
+  {
    "id": "atelier-mac",
    "name": "Atelier",
    "url": "https://appsbymo.app/atelier/",
@@ -481,7 +496,7 @@
    "discount": "50% off the one-time license",
    "code": "",
    "starts": "2027-01-01",
-   "ends": "2027-01-16",
+   "ends": "2027-01-15",
    "description": "Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically",
    "added": "2027-01-01",
    "image": "https://lidnight.app/assets/og-en.jpg",
@@ -1256,22 +1271,6 @@
    "added": "2026-12-19",
    "image": "https://appsec.training/og.png",
    "logo": "https://appsec.training/favicon-192.png",
-   "ended": "2026-12-25"
-  },
-  {
-   "id": "aso-atlas",
-   "name": "ASO Atlas",
-   "url": "https://asoatlas.com/",
-   "section": "christmas",
-   "category": "dev",
-   "discount": "30% off the first year of the Yearly plan",
-   "code": "HOLIDAY30",
-   "starts": "2026-12-15",
-   "ends": "2027-01-05",
-   "description": "App Store keyword research and rank tracking for iOS, Mac and Google Play apps",
-   "added": "2026-12-14",
-   "image": "https://asoatlas.com/og-image.png?v=1",
-   "logo": "https://asoatlas.com/apple-touch-icon.png",
    "ended": "2026-12-25"
   },
   {

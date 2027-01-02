@@ -52,7 +52,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 - [New Year deals](#new-year-deals)
   - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
-  - [Developer tools](#developer-tools) (1)
+  - [Developer tools](#developer-tools) (2)
   - [Design and UI](#design-and-ui) (1)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
@@ -95,7 +95,8 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
-| [Lidnight](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically | **50% off the one-time license** | 1&nbsp;Jan&nbsp;to&nbsp;16&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | **30% off the first year of the Yearly plan** with code `HOLIDAY30` | 15&nbsp;Dec&nbsp;to&nbsp;5&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Lidnight](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically | **50% off the one-time license** | 1&nbsp;Jan&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://lidnight.app/en/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Design and UI
 
@@ -282,7 +283,6 @@ These offers have ended.
 | [3DRoomDesign.ai](https://3droomdesign.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Turn a floor plan into a 3D model or use a room photo to preview different layouts and Christmas decorations with AI | 20% off first month + 10% off first credit pack (excl. Lite) | 25&nbsp;Dec |
 | [AI Teleprompter](https://aiteleprompterapp.com/holiday-sale/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Teleprompter app that scrolls your script as you speak, with a floating prompter over other apps and mirror mode | 50% off Pro, first year of annual or lifetime | 25&nbsp;Dec |
 | [AppSec.training](https://appsec.training/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Application security, DevSecOps and secure SDLC training on the web | 50% off all courses | 25&nbsp;Dec |
-| [ASO Atlas](https://asoatlas.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps | 30% off the first year of the Yearly plan | 25&nbsp;Dec |
 | [BabaPic](https://www.babapic.cc/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | BabaPic is a native macOS app for batch image compression, conversion, resizing and renaming, all processed locally | 50% off Pro (about $9.50, was $19) | 25&nbsp;Dec |
 | [Clean House](https://cleanhousemac.com/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | Native Mac storage cleaner that explains files, tracks 24-hour growth, and identifies Xcode, Gradle and local AI model data before cleanup | 30% off: $9.99 to $6.99 once for 2 Macs | 25&nbsp;Dec |
 | [Clearpane](https://getclearpane.app/?utm_source=dev.express&utm_medium=github&utm_campaign=christmas-2026) | A Mac app that explains hundreds of macOS processes and says whether each is safe to quit, with a menu bar status icon | 53% off: $19 to $9 one-time for 2 Macs, no code | 25&nbsp;Dec |
